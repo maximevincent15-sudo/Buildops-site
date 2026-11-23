@@ -126,7 +126,7 @@ footer a:hover{color:white;}
       <div class="hero-tag">Légal · RGPD</div>
       <h1>Politique de confidentialité</h1>
       <p class="hero-sub">Comment nous collectons, utilisons et protégeons vos données personnelles. En conformité avec le RGPD.</p>
-      <div class="hero-date">Dernière mise à jour : 2 novembre 2026</div>
+      <div class="hero-date">Dernière mise à jour : 23 novembre 2026</div>
     </section>
 
     <section class="section">
@@ -158,6 +158,7 @@ footer a:hover{color:white;}
         <li>Adresse IP</li>
         <li>Type de navigateur et système d'exploitation</li>
         <li>Pages visitées et durée de visite (via Vercel Analytics, anonymisé)</li>
+        <li>Pages consultées et clics sur le site, pages consultées dans l'application (via PostHog, sans cookie ni adresse IP conservée)</li>
         <li>Logs d'authentification (pour la sécurité)</li>
       </ul>
 
@@ -285,6 +286,10 @@ footer a:hover{color:white;}
           <td>Sentry — Functional Software Inc. (datacenter Francfort, Allemagne ; sans adresse IP ni email)</td>
         </tr>
         <tr>
+          <td>Mesure d'audience et d'usage</td>
+          <td>PostHog Inc. (datacenter Francfort, Allemagne ; sans cookie ni adresse IP conservée)</td>
+        </tr>
+        <tr>
           <td>Lecture d'étiquettes (option « Scanner »)</td>
           <td>Anthropic PBC (États-Unis, clauses contractuelles types ; photos non conservées)</td>
         </tr>
@@ -306,6 +311,7 @@ footer a:hover{color:white;}
       <p>Le site firovia.fr <strong>ne dépose aucun cookie nécessitant votre consentement</strong> : c'est pourquoi aucun bandeau cookies ne vous est présenté.</p>
       <ul>
         <li><strong>Mesure d'audience</strong> : Vercel Analytics compte les visites de façon anonyme, sans cookie ; les visiteurs ne sont pas suivis d'un jour à l'autre.</li>
+        <li><strong>Mesure d'usage</strong> : PostHog (serveurs dans l'Union européenne) compte les pages consultées et les clics sur le site, et les pages consultées dans l'application, pour améliorer Firovia. Aucun cookie ni stockage dans votre navigateur, aucune adresse IP conservée, aucune saisie ni enregistrement d'écran ; les adresses des pages sont nettoyées (jetons, identifiants) avant envoi. Dans l'application, les pages consultées sont rattachées à l'identifiant technique de votre compte, jamais à votre nom ni à votre email. La mesure est désactivée si votre navigateur demande à ne pas être suivi (« Do Not Track »).</li>
         <li><strong>Polices d'affichage</strong> : hébergées sur nos propres serveurs, sans appel à un service tiers.</li>
         <li><strong>Réservation d'une démonstration</strong> : la fenêtre de réservation Cal.com ne s'ouvre que lorsque vous cliquez dessus. Ce service peut alors utiliser les cookies nécessaires à son fonctionnement.</li>
         <li><strong>Vidéo de démonstration</strong> : hébergée sur nos propres serveurs, sans lecteur tiers ni cookie.</li>
@@ -341,5 +347,6 @@ footer a:hover{color:white;}
 </footer>
 
 <script src="/js/origine.js" defer></script>
+<script src="/js/mesure.js" defer></script>
 </body>
 </html>
