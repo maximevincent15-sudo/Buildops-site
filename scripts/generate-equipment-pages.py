@@ -59,7 +59,10 @@ FAMILIES = [
         "mock": {"rep": "EXT-04", "fam": "Extincteurs", "zone": "Accueil", "loc": "Hall, près des ascenseurs", "meta": "Eau pulvérisée + additif 6 L · Sicli · 2019"},
         "faq_specific": ("Firovia calcule-t-il l'année de réforme des extincteurs ?", "Oui. À partir de l'année de mise en service, Firovia affiche l'année de réforme : 20 ans pour les extincteurs à eau et à poudre (pas de durée fixée pour le CO2). Les appareils concernés ressortent en rouge dans l'inventaire."),
         "apsad": "R4",
-        "blog": ("/blog/qr-code-extincteur-etiquette-maintenance", "le guide des étiquettes QR code sur les extincteurs"),
+        "blog": [
+            ("/blog/verification-extincteurs-annuelle", "ce que contrôle la vérification annuelle des extincteurs"),
+            ("/blog/qr-code-extincteur-etiquette-maintenance", "le guide des étiquettes QR code sur les extincteurs"),
+        ],
     },
     {
         "slug": "logiciel-verification-ria",
@@ -433,7 +436,10 @@ def page(f):
     desc_attr = html.escape(f["desc"], quote=True)
     title_attr = html.escape(f["title"], quote=True)
     extra_t, extra_p = f["extra"]
-    blog = f'<p>Pour aller plus loin&nbsp;: <a href="{f["blog"][0]}" style="color:var(--acc);font-weight:600">{fr(f["blog"][1])}</a>.</p>' if f["blog"] else ""
+    # « blog » : un lien (url, texte), une liste de liens, ou None
+    blogs = f["blog"] if isinstance(f["blog"], list) else ([f["blog"]] if f["blog"] else [])
+    links = " et ".join(f'<a href="{u}" style="color:var(--acc);font-weight:600">{fr(t)}</a>' for u, t in blogs)
+    blog = f'<p>Pour aller plus loin&nbsp;: {links}.</p>' if blogs else ""
     faq_html = "".join(f"<details><summary>{fr(q)}</summary><p>{fr(a)}</p></details>" for q, a in faqs)
     others_html = "".join(
         f'<a href="/{o["slug"]}">{fr(o["nav"])}<span>{fr(o["h1"][0] + " " + o["h1"][1])}</span></a>' for o in others
@@ -635,6 +641,7 @@ def page(f):
 </footer>
 
 <script src="/js/origine.js" defer></script>
+<script src="/js/mesure.js" defer></script>
 </body>
 </html>
 """
