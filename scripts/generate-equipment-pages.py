@@ -476,7 +476,8 @@ def page(f):
 <link href="/fonts/fonts.css" rel="stylesheet"/>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/_vercel/speed-insights/script.js"></script>
-<style>{CSS}</style>
+<style>html{{font-variant-numeric:lining-nums;}}/* chiffres alignés : Syne dessine par défaut des chiffres « à l'ancienne » */
+{CSS}</style>
 </head>
 <body>
 
