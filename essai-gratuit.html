@@ -205,7 +205,7 @@ footer a:hover{color:white;}
   <section class="hero">
     <div class="hero-tag">Essai gratuit 14 jours</div>
     <h1>Choisissez votre formule.<br/><em>Démarrez sans risque.</em></h1>
-    <p class="hero-sub">Toutes nos formules incluent un essai gratuit de 14 jours. Sans carte bancaire. Vous changerez de plan ou résilierez à tout moment.</p>
+    <p class="hero-sub">Toutes nos formules incluent un essai gratuit de 14 jours. Sans carte bancaire. Sans engagement en mensuel : vous changerez de formule ou résilierez à tout moment.</p>
   </section>
 
   <!-- ═══════════════════ PRICING ═══════════════════ -->
@@ -216,15 +216,15 @@ footer a:hover{color:white;}
     <!-- Toggle Mensuel / Annuel -->
     <div class="billing-toggle-wrap">
       <div class="billing-toggle" role="tablist">
-        <button class="billing-opt" data-period="monthly">Mensuel</button>
-        <button class="billing-opt active" data-period="annual">
+        <button class="billing-opt active" data-period="monthly">Mensuel</button>
+        <button class="billing-opt" data-period="annual">
           Annuel
-          <span class="billing-save">−2 mois</span>
+          <span class="billing-save">10 mois sur 12</span>
         </button>
       </div>
     </div>
 
-    <div class="pricing-grid period-annual" id="pricingGrid">
+    <div class="pricing-grid period-monthly" id="pricingGrid">
 
       <!-- ESSENTIEL -->
       <div class="plan" data-plan="essentiel">
@@ -239,12 +239,12 @@ footer a:hover{color:white;}
           </span>
         </div>
         <p class="plan-equiv plan-equiv-monthly">Minimum 2 techniciens facturés · 39 € dès le 11<sup>e</sup></p>
-        <p class="plan-equiv plan-equiv-annual">2 mois offerts · minimum 2 techniciens · 390 € dès le 11<sup>e</sup></p>
+        <p class="plan-equiv plan-equiv-annual">10 mois payés sur 12 · minimum 2 techniciens · 390 € dès le 11<sup>e</sup></p>
         <p class="plan-desc">Tout le terrain, du planning à la facture. Pour quitter enfin le papier et Excel.</p>
         <div class="plan-techs">👤 2 comptes bureau inclus</div>
         <ul class="plan-feats">
           <li>Planning + rapports terrain</li>
-          <li>Registres APSAD</li>
+          <li>Registres prêts pour vos audits APSAD</li>
           <li>Visites préventives automatiques</li>
           <li>Contrats et facturation du mois</li>
           <li>Devis, factures et catalogue</li>
@@ -269,7 +269,7 @@ footer a:hover{color:white;}
           </span>
         </div>
         <p class="plan-equiv plan-equiv-monthly">Minimum 3 techniciens facturés · 59 € dès le 11<sup>e</sup></p>
-        <p class="plan-equiv plan-equiv-annual">2 mois offerts · minimum 3 techniciens · 590 € dès le 11<sup>e</sup></p>
+        <p class="plan-equiv plan-equiv-annual">10 mois payés sur 12 · minimum 3 techniciens · 590 € dès le 11<sup>e</sup></p>
         <p class="plan-desc">Le terrain + le pilotage de l'activité : rentabilité, temps passé, paie.</p>
         <div class="plan-techs">👥 5 comptes bureau inclus</div>
         <ul class="plan-feats">
@@ -289,7 +289,7 @@ footer a:hover{color:white;}
       <div class="choice-content">
         <div class="choice-text">
           <div class="choice-label">Votre choix</div>
-          <div class="choice-value">Plan <span id="choicePlan">Pro</span> · <span id="choicePeriod">Annuel</span></div>
+          <div class="choice-value">Plan <span id="choicePlan">Pro</span> · <span id="choicePeriod">Mensuel</span></div>
         </div>
         <button id="startBtn" class="start-btn">
           Démarrer mon essai gratuit
@@ -374,7 +374,7 @@ footer a:hover{color:white;}
     </div>
     <div class="faq-item">
       <div class="faq-q">Que se passe-t-il après les 14 jours ?</div>
-      <div class="faq-a">Si vous décidez de continuer, vous saisissez vos infos de paiement et confirmez le plan choisi. <strong>Si vous ne faites rien, votre compte est suspendu sans aucun prélèvement.</strong> Vos données restent disponibles 30 jours pour réactivation.</div>
+      <div class="faq-a">Aucun prélèvement automatique. Si vous continuez, vous choisissez votre formule et saisissez votre moyen de paiement. <strong>Si vous ne faites rien, rien n'est prélevé.</strong> Vos données restent récupérables pendant 30 jours. Nous vous appelons avant la fin de l'essai pour faire le point avec vous.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Puis-je changer de plan après l'inscription ?</div>
@@ -418,7 +418,7 @@ footer a:hover{color:white;}
   const LEGACY_PLANS = { starter: 'essentiel', enterprise: 'pro' };
   const askedPlan = urlParams.get('plan') || 'pro';
   const initPlan = ['essentiel', 'pro'].includes(LEGACY_PLANS[askedPlan] || askedPlan) ? (LEGACY_PLANS[askedPlan] || askedPlan) : 'pro';
-  const initPeriod = urlParams.get('period') || 'annual'; // annual, monthly
+  const initPeriod = urlParams.get('period') || 'monthly'; // monthly (par défaut), annual
 
   /* ────────── Sélection des éléments ────────── */
   const grid = document.getElementById('pricingGrid');
@@ -466,7 +466,7 @@ footer a:hover{color:white;}
 
     // Récap choix
     choicePlanEl.textContent = planLabels[currentPlan] || 'Pro';
-    choicePeriodEl.textContent = periodLabels[currentPeriod] || 'Annuel';
+    choicePeriodEl.textContent = periodLabels[currentPeriod] || 'Mensuel';
 
   }
 

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <title>Sécurité & confidentialité — Firovia</title>
-<meta name="description" content="Comment Firovia protège vos données : hébergement européen, chiffrement, isolation multi-tenant, conformité RGPD. Notre approche complète de la sécurité."/>
+<meta name="description" content="Comment Firovia protège vos données : données hébergées en France, chiffrement, isolation entre comptes, RGPD. Notre approche complète de la sécurité."/>
 <meta name="author" content="Firovia"/>
 <link rel="canonical" href="https://firovia.fr/securite"/>
 
@@ -188,7 +188,7 @@ footer a:hover{color:white;}
           </div>
           <div>
             <h3>Données hébergées en France</h3>
-            <p>Base de données et fichiers stockés à Paris (Supabase, région eu-west-3). Aucune donnée stockée hors de l'Union européenne.</p>
+            <p>Base de données et fichiers stockés à Paris (Supabase, région eu-west-3).</p>
           </div>
         </div>
 
@@ -251,7 +251,7 @@ footer a:hover{color:white;}
     <div class="container">
       <span class="section-num">01 — Infrastructure</span>
       <h2>Où sont stockées vos données</h2>
-      <p>Firovia n'utilise <strong>aucun service hors Union européenne</strong> pour le stockage de vos données. Voici la liste complète de nos sous-traitants techniques&nbsp;:</p>
+      <p>Vos données d'exploitation (clients, sites, équipements, rapports, photos, factures) sont <strong>hébergées à Paris</strong>. Voici la liste complète de nos sous-traitants techniques, la même que dans notre <a href="/confidentialite">politique de confidentialité</a>&nbsp;:</p>
 
       <table class="tech-table">
         <tr>
@@ -279,13 +279,29 @@ footer a:hover{color:white;}
           <td>Anthropic — traitement ponctuel aux États-Unis, photos non conservées</td>
         </tr>
         <tr>
+          <td>Paiement des abonnements</td>
+          <td>Stripe Payments Europe — Irlande (UE)</td>
+        </tr>
+        <tr>
+          <td>Mesure d'audience</td>
+          <td>PostHog — Francfort, Allemagne, sans cookie ni adresse IP conservée</td>
+        </tr>
+        <tr>
+          <td>Vérification anti-robot à la connexion</td>
+          <td>Cloudflare Turnstile — États-Unis (Data Privacy Framework)</td>
+        </tr>
+        <tr>
+          <td>Prise de rendez-vous de démonstration</td>
+          <td>Cal.com — États-Unis (clauses contractuelles types)</td>
+        </tr>
+        <tr>
           <td>Nom de domaine</td>
           <td>OVHcloud — France</td>
         </tr>
       </table>
 
       <div class="callout">
-        <strong>Pourquoi c'est important&nbsp;:</strong> vos données sont stockées exclusivement dans des centres de données situés dans l'Union européenne. Plusieurs de nos prestataires ayant une société mère américaine, leurs contrats de traitement (DPA) intègrent les clauses contractuelles types de la Commission européenne, qui encadrent tout accès éventuel depuis l'étranger. La seule exception est la fonction facultative de lecture d'étiquettes, dont les photos sont traitées ponctuellement puis jamais conservées.
+        <strong>Pourquoi c'est important&nbsp;:</strong> vos données d'exploitation sont hébergées à Paris. Plusieurs de nos prestataires ayant une société mère américaine, leurs contrats de traitement (DPA) intègrent les clauses contractuelles types de la Commission européenne, qui encadrent tout accès éventuel depuis l'étranger. Trois services passent par les États-Unis sans stocker vos données d'exploitation&nbsp;: la lecture d'étiquettes (facultative, photos jamais conservées), la vérification anti-robot à la connexion et la prise de rendez-vous de démonstration.
       </div>
     </div>
   </section>

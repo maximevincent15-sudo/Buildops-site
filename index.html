@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <title>Firovia — Logiciel de gestion maintenance sécurité incendie</title>
-<meta name="description" content="Firovia : le SaaS de gestion pour les PME de maintenance en sécurité incendie. Planning, rapports mobiles, conformité réglementaire — depuis le bureau et le terrain."/>
-<meta name="keywords" content="maintenance incendie, SaaS BTP, gestion interventions, registre APSAD, conformité réglementaire, planning techniciens, rapport contrôle incendie, extincteurs RIA SSI"/>
+<meta name="description" content="Firovia : le SaaS de gestion pour les PME de maintenance en sécurité incendie. Planning, rapports sur téléphone appareil par appareil, registres, devis et factures, depuis le bureau et le terrain."/>
+<meta name="keywords" content="maintenance incendie, SaaS BTP, gestion interventions, registre de sécurité, planning techniciens, rapport contrôle incendie, extincteurs RIA SSI"/>
 <meta name="author" content="Firovia"/>
 <link rel="canonical" href="https://firovia.fr/"/>
 
@@ -15,7 +15,7 @@
 <meta property="og:site_name" content="Firovia"/>
 <meta property="og:url" content="https://firovia.fr/"/>
 <meta property="og:title" content="Firovia — Le logiciel des PME de maintenance incendie"/>
-<meta property="og:description" content="Planning, rapports terrain, conformité réglementaire. Conçu pour les PME de sécurité incendie. Essai gratuit 14 jours."/>
+<meta property="og:description" content="Planning, rapports sur téléphone appareil par appareil, registres, devis et factures. Conçu pour les entreprises de maintenance incendie. Essai gratuit 14 jours."/>
 <meta property="og:image" content="https://firovia.fr/og-image.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
@@ -25,7 +25,7 @@
 <!-- Twitter / X -->
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Firovia — Le logiciel des PME de maintenance incendie"/>
-<meta name="twitter:description" content="Planning, rapports terrain, conformité réglementaire. Essai gratuit 14 jours."/>
+<meta name="twitter:description" content="Planning, rapports sur téléphone appareil par appareil, registres, devis et factures. Essai gratuit 14 jours."/>
 <meta name="twitter:image" content="https://firovia.fr/og-image.jpg"/>
 
 <!-- Schema.org JSON-LD (Google rich results) -->
@@ -36,7 +36,7 @@
   "name": "Firovia",
   "applicationCategory": "BusinessApplication",
   "operatingSystem": "Web",
-  "description": "Logiciel SaaS de gestion pour les PME de maintenance en sécurité incendie. Planning, rapports mobiles, conformité réglementaire.",
+  "description": "Logiciel SaaS de gestion pour les PME de maintenance en sécurité incendie. Planning, rapports sur téléphone appareil par appareil, registres, devis et factures.",
   "url": "https://firovia.fr/",
   "offers": {
     "@type": "AggregateOffer",
@@ -310,6 +310,10 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;}
   box-shadow:0 4px 12px rgba(28,33,48,.06);
 }
 
+/* ═══════════════════ APERÇU DU TABLEAU DE BORD ═══════════════════ */
+.stats-shot{margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--brd);box-shadow:var(--shadow-soft);background:#fff;}
+.stats-shot img{display:block;width:100%;height:auto;}
+.stats-shot figcaption{padding:10px 16px;font-size:.8rem;color:var(--ink2);border-top:1px solid var(--brd);}
 /* ═══════════════════ STATS (chiffres animés) ═══════════════════ */
 .stats{
   padding:80px 24px 60px;
@@ -1221,7 +1225,7 @@ footer{
       <span class="underline">enfin <span class="serif">organisées.</span></span>
     </h1>
     <p class="hero-sub">
-      Planning, rapports terrain signés et registres APSAD au même endroit.
+      Planning, rapports terrain signés et registres prêts pour vos audits APSAD au même endroit.
       Conçu pour les PME qui veulent arrêter de jongler entre Excel, mails et papier.
     </p>
     <div class="hero-actions">
@@ -1260,39 +1264,21 @@ footer{
     <span class="norm-tag">NF S 61-933</span>
     <span class="norm-tag">NF EN 671</span>
     <span class="norm-tag">Code du travail R4227</span>
-    <span class="norm-tag">RGPD UE</span>
+    <span class="norm-tag">RGPD</span>
   </div>
 </section>
 
-<!-- ═══════════════════ STATS (chiffres clés animés) ═══════════════════ -->
+<!-- ═══════════════════ APERÇU DU TABLEAU DE BORD (capture du compte de démo) ═══════════════════ -->
 <section class="stats">
   <div class="section-head visible">
-    <div class="section-tag">Les chiffres parlent</div>
-    <h2>L'activité de vos PME, <span class="serif">en un coup d'œil.</span></h2>
-    <p class="section-sub">Ce que Firovia centralise pour les entreprises de maintenance incendie au quotidien.</p>
+    <div class="section-tag">Le tableau de bord</div>
+    <h2>Toute votre activité, <span class="serif">en un coup d'œil.</span></h2>
+    <p class="section-sub">Chiffre d'affaires du mois, visites à facturer, impayés, interventions du jour : ce que voit le gérant en ouvrant Firovia le matin.</p>
   </div>
-  <div class="stats-grid">
-    <div class="stat" data-stat="1">
-      <div class="stat-lbl">Interventions / mois</div>
-      <div class="stat-val" data-count="247">247</div>
-      <div class="stat-sub up">↗ +14 % vs mois précédent</div>
-    </div>
-    <div class="stat tinted-blue" data-stat="2">
-      <div class="stat-lbl">Contrôles à jour</div>
-      <div class="stat-val" data-count="100"><span data-num="100">0</span><span class="unit">%</span></div>
-      <div class="stat-sub up">✓ Aucun retard de contrôle</div>
-    </div>
-    <div class="stat" data-stat="3">
-      <div class="stat-lbl">Heure / semaine</div>
-      <div class="stat-val">−<span data-num="10">0</span><span class="unit">h</span></div>
-      <div class="stat-sub up">↘ Moins de paperasse admin</div>
-    </div>
-    <div class="stat tinted-blue" data-stat="4">
-      <div class="stat-lbl">Délai paiement</div>
-      <div class="stat-val">−<span data-num="12">0</span><span class="unit">j</span></div>
-      <div class="stat-sub up">↘ Facturation plus rapide</div>
-    </div>
-  </div>
+  <figure class="stats-shot">
+    <img src="/tableau-de-bord-demo.jpg" width="1496" height="812" loading="lazy" decoding="async" alt="Tableau de bord de Firovia sur un compte de démonstration : chiffre d'affaires encaissé du mois, visites à facturer, impayés et interventions du jour."/>
+    <figcaption>Compte de démonstration, données d'exemple.</figcaption>
+  </figure>
 </section>
 
 <!-- ═══════════════════ POUR QUI (cards numérotées 01-04) ═══════════════════ -->
@@ -1303,7 +1289,7 @@ footer{
       <h2>Firovia est fait <span class="serif">pour vous si…</span></h2>
       <p class="section-sub">
         Vous installez ou maintenez des extincteurs, RIA, BAES, SSI, désenfumage.
-        Vous tenez des registres APSAD. Vous perdez 1h par jour à ressaisir.
+        Vous tenez les registres de vos clients. Vous perdez 1h par jour à ressaisir.
       </p>
     </div>
     <div class="cards-numbered">
@@ -1316,7 +1302,7 @@ footer{
       <div class="numcard">
         <div class="numcard-num">02</div>
         <h3>Mainteneurs périodiques</h3>
-        <p>Vérifications annuelles, semestrielles, registres APSAD. Vous courez après les tampons clients.</p>
+        <p>Vérifications annuelles, semestrielles, registres à jour. Vous courez après les tampons clients.</p>
         <div class="numcard-arrow">→</div>
       </div>
       <div class="numcard">
@@ -1375,7 +1361,7 @@ footer{
         <p class="feat-col-desc">Centralisez vos clients, vos sites et toutes leurs interventions au même endroit.</p>
         <div class="feat-col-list">
           <div class="feat-li">Fiches clients multi-sites</div>
-          <div class="feat-li">Registre de chaque site et affiche QR pour le client</div>
+          <div class="feat-li">Registre de chaque site et affiche QR à votre nom</div>
           <div class="feat-li">Visites suivantes planifiées automatiquement</div>
           <div class="feat-li">Archivage des rapports illimité</div>
           <div class="feat-li">Techniciens, frais &amp; heures sup</div>
@@ -1397,7 +1383,8 @@ footer{
           <div class="feat-li">Devis signé sur place, transformé en facture</div>
           <div class="feat-li">Contrats de maintenance, facturation du mois</div>
           <div class="feat-li">Portail client : rapports, factures, visites</div>
-          <div class="feat-li">Tableau de bord business (CA, impayés)</div>
+          <div class="feat-li">Bon de livraison et PV de réception</div>
+          <div class="feat-li">Pilotage : CA par technicien, impayés</div>
           <div class="feat-li">Export comptable et paie</div>
         </div>
       </div>
@@ -1461,7 +1448,7 @@ footer{
 <section class="dark-section">
   <div class="dark-split">
     <div class="dark-left">
-      <div class="section-tag" style="margin-bottom:18px;">Conformité réglementaire</div>
+      <div class="section-tag" style="margin-bottom:18px;">Échéances réglementaires</div>
       <h2>Ne ratez plus <span class="hl">aucun contrôle.</span></h2>
       <p class="dark-desc">Firovia centralise les contrôles périodiques de vos équipements (extincteurs, RIA, désenfumage, SSI, alarmes incendie) et vous alerte automatiquement avant chaque échéance. En cas de contrôle, vous êtes prêt.</p>
       <div class="dark-items">
@@ -1587,7 +1574,7 @@ footer{
         <button class="billing-opt" data-period="monthly">Mensuel</button>
         <button class="billing-opt active" data-period="annual">
           Annuel
-          <span class="billing-save">−2 mois</span>
+          <span class="billing-save">10 mois sur 12</span>
         </button>
       </div>
     </div>
@@ -1604,7 +1591,7 @@ footer{
             <span class="unit-annual">€ HT / technicien / an</span>
           </span>
         </div>
-        <p class="plan-equiv">Soit 2 mois offerts par rapport au mensuel</p>
+        <p class="plan-equiv">Soit 10 mois payés sur 12</p>
         <p class="plan-desc">Tout le terrain, du planning à la facture. Pour quitter enfin le papier et Excel.</p>
         <div class="plan-techs">👤 Minimum 2 techniciens · 2 comptes bureau inclus</div>
         <ul class="plan-feats">
@@ -1636,7 +1623,7 @@ footer{
             <span class="unit-annual">€ HT / technicien / an</span>
           </span>
         </div>
-        <p class="plan-equiv">Soit 2 mois offerts par rapport au mensuel</p>
+        <p class="plan-equiv">Soit 10 mois payés sur 12</p>
         <p class="plan-desc">Le terrain + le pilotage de l'activité : rentabilité, temps passé, paie.</p>
         <div class="plan-techs">👥 Minimum 3 techniciens · 5 comptes bureau inclus</div>
         <ul class="plan-feats">
@@ -1697,7 +1684,7 @@ footer{
           <span class="faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
         </summary>
         <div class="faq-a">
-          Un smartphone (iPhone ou Android) ou une tablette. L'application web fonctionne dans le navigateur, pas besoin d'installer une appli. L'application reste utilisable avec une connexion faible (4G, sous-sols, chaufferies) ; la saisie complète des rapports sans aucun réseau arrive prochainement.
+          Un smartphone (iPhone ou Android) ou une tablette. L'application web fonctionne dans le navigateur, pas besoin d'installer une appli. Et ça marche aussi sans réseau : le matin, le technicien appuie sur « Préparer ma journée », puis il fait ses contrôles, ses photos et son rapport même en sous-sol ou en chaufferie. Tout part dès que le réseau revient. Le bureau, lui, travaille sur ordinateur.
         </div>
       </details>
 
@@ -1737,7 +1724,7 @@ footer{
           <span class="faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
         </summary>
         <div class="faq-a">
-          Aucun prélèvement automatique : nous vous contactons à l'issue des 14 jours pour valider ensemble que Firovia répond à vos besoins. Si oui, nous démarrons. Si non, votre compte se met en pause sans frais et vos données restent disponibles pendant 90 jours pour reprise éventuelle.
+          Aucun prélèvement automatique. À la fin des 14 jours, vous choisissez votre formule si vous continuez. Sinon, rien n'est prélevé et vos données restent récupérables pendant 30 jours. Nous vous appelons avant la fin de l'essai pour faire le point avec vous.
         </div>
       </details>
 
