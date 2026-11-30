@@ -385,7 +385,7 @@ def mockup(f):
           <div class="pm-label">Liste de contrôle</div>
           <ul class="pm-list">{rows}</ul>
           <div class="pm-label">Verdict</div>
-          <div class="pm-chips"><span class="on">Conforme</span><span>À surveiller</span><span>À réformer</span></div>
+          <div class="pm-chips"><span class="on">Conforme</span><span>À traiter</span></div>
           <div class="pm-label">Opérations réalisées</div>
           <div class="pm-chips ops">{ops}</div>
           <div class="pm-save">Enregistrer et suivant</div>
