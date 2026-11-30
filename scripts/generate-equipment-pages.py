@@ -535,7 +535,7 @@ def page(f):
         <div class="step">
           <div class="step-n">3</div>
           <h3>Donner le résultat</h3>
-          <p>{fr("Conforme, à surveiller ou à réformer. Puis les opérations faites sur place :")}</p>
+          <p>{fr("Conforme, ou à traiter avec l'action à prévoir (réparation, remplacement). Puis les opérations faites sur place :")}</p>
           <div class="tags">{''.join(f'<span>{fr(o)}</span>' for o in f['ops'])}</div>
           <p style="margin-top:10px">{fr("Une anomalie ? Le technicien note un résumé, l'action recommandée et une priorité.")}</p>
         </div>
