@@ -462,14 +462,14 @@ def page(f):
 <meta property="og:url" content="{url}"/>
 <meta property="og:title" content="{title_attr}"/>
 <meta property="og:description" content="{desc_attr}"/>
-<meta property="og:image" content="{SITE}/og-image.png"/>
+<meta property="og:image" content="{SITE}/og-image.jpg"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
 <meta property="og:locale" content="fr_FR"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="{title_attr}"/>
 <meta name="twitter:description" content="{desc_attr}"/>
-<meta name="twitter:image" content="{SITE}/og-image.png"/>
+<meta name="twitter:image" content="{SITE}/og-image.jpg"/>
 
 {ld_html}
 

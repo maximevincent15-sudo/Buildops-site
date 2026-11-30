@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<!-- Source de og-image.png (1200 × 630), l'image affichée quand on partage firovia.fr.
+     Rendu : python3 scripts/generate-og-image.py (Chrome sans interface).
+     Capture du téléphone : compte de démonstration, données fictives. -->
+<style>
+@font-face { font-family: 'Syne'; font-weight: 400 800; src: url(../fonts/syne-latin.woff2) format('woff2'); }
+@font-face { font-family: 'DM Sans'; font-weight: 300 700; src: url(../fonts/dm-sans-latin.woff2) format('woff2'); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-variant-numeric: lining-nums;
+  color: #fff;
+  background:
+    linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px) 0 0 / 60px 60px,
+    linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px) 0 0 / 60px 60px,
+    radial-gradient(circle at 12% 0%, rgba(255,255,255,.18), transparent 45%),
+    linear-gradient(135deg, #3A5CA8 0%, #5578C8 100%);
+  position: relative;
+}
+.left { position: absolute; left: 72px; top: 64px; width: 640px; height: 502px; display: flex; flex-direction: column; }
+.brand { display: flex; align-items: center; gap: 18px; }
+.brand svg { width: 64px; height: 64px; filter: drop-shadow(0 6px 14px rgba(20,30,70,.25)); }
+.brand span { font-family: 'Syne'; font-weight: 800; font-size: 40px; letter-spacing: -.5px; }
+.pill { margin-top: 44px; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px;
+  background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.28); border-radius: 999px;
+  padding: 8px 16px; font-size: 15px; font-weight: 600; letter-spacing: 2.4px; text-transform: uppercase; }
+.pill i { width: 9px; height: 9px; border-radius: 50%; background: #FF6B6B; display: block; }
+h1 { margin-top: 22px; font-family: 'Syne'; font-weight: 700; font-size: 50px; line-height: 1.12; letter-spacing: -.8px; }
+.sub { margin-top: 20px; font-size: 24px; line-height: 1.4; color: #E3EBFB; max-width: 600px; }
+.bottom { margin-top: auto; display: flex; align-items: center; gap: 28px; }
+.cta { display: inline-flex; align-items: center; gap: 12px; background: #fff; color: #3A5CA8; border-radius: 999px;
+  padding: 16px 26px; font-size: 22px; font-weight: 700; box-shadow: 0 8px 24px rgba(20,30,70,.22); }
+.cta svg { width: 22px; height: 22px; }
+.url { font-size: 22px; font-weight: 500; color: #E3EBFB; }
+.phone { position: absolute; left: 796px; top: 74px; width: 340px; border-radius: 44px; background: #1A1F2E; padding: 12px;
+  box-shadow: 0 30px 60px rgba(15,22,50,.38), 0 0 0 1px rgba(255,255,255,.12); }
+.phone .screen { border-radius: 33px; overflow: hidden; background: #F5F7FB; }
+.phone img { width: 100%; display: block; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="7" fill="#fff"/>
+        <g fill="#3A5CA8">
+          <rect x="10" y="8" width="4.2" height="16.5" rx="0.5"/>
+          <rect x="10" y="8" width="13" height="4.2" rx="0.5"/>
+          <rect x="10" y="14.4" width="9.5" height="3.6" rx="0.5"/>
+        </g>
+      </svg>
+      <span>Firovia</span>
+    </div>
+    <div class="pill"><i></i>Maintenance incendie</div>
+    <h1>Le logiciel des PME<br/>de maintenance incendie.</h1>
+    <p class="sub">Rapports sur téléphone appareil par appareil, planning, registres et étiquettes QR.</p>
+    <div class="bottom">
+      <span class="cta">Essai gratuit 14 jours
+        <svg viewBox="0 0 24 24" fill="none" stroke="#3A5CA8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </span>
+      <span class="url">firovia.fr</span>
+    </div>
+  </div>
+  <div class="phone"><div class="screen"><img src="og-phone.jpg" alt=""/></div></div>
+</body>
+</html>
