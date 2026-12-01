@@ -30,6 +30,10 @@
 - [Portes coupe-feu](https://firovia.fr/logiciel-portes-coupe-feu): contrôle des portes coupe-feu, degré coupe-feu noté pour chaque porte.
 - [Colonnes sèches](https://firovia.fr/logiciel-colonnes-seches): vérification des colonnes sèches, raccords, vannes de niveau, essai de mise en charge.
 
+## Comparatifs
+
+- [Firovia ou Organilog](https://firovia.fr/firovia-ou-organilog): comparaison honnête avec Organilog (logiciel d'interventions multi-métiers) pour une entreprise de maintenance incendie : rapports, registre, affiche QR, prix, mise en route.
+
 ## Guides
 
 - [Logiciel de maintenance incendie : comment choisir](https://firovia.fr/blog/logiciel-maintenance-incendie-comment-choisir-2026): les critères pour choisir un logiciel quand on est une PME de maintenance incendie.

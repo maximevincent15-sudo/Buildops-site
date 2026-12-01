@@ -215,7 +215,7 @@ def faq_items(f):
         q1,
         f["faq_specific"],
         (f"Comment reprendre la liste des {f['nouns']} de mes clients ?",
-         "Avec l'import Excel en libre-service, ou dans « Parc du site » : vous collez le tableau copié dans un ancien rapport (Word, PDF ou Excel) et les colonnes sont reconnues. La reprise faite par nos soins est sur devis."),
+         "Avec l'import Excel en libre-service, ou dans « Parc du site » : vous collez le tableau copié dans un ancien rapport (Word, PDF ou Excel) et les colonnes sont reconnues. L'import de vos fichiers fait partie de la mise en route à distance, qui est comprise. Une reprise complexe (ancien logiciel, gros volumes, papier) se fait sur devis."),
         ("Faut-il installer une application ?",
          "Non. Firovia s'ouvre dans le navigateur du téléphone (iPhone ou Android) et s'ajoute à l'écran d'accueil. Les contrôles s'enregistrent même sans réseau."),
     ]

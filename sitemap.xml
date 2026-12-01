@@ -67,6 +67,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://firovia.fr/firovia-ou-organilog</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://firovia.fr/blog</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
