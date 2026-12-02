@@ -216,6 +216,8 @@ def faq_items(f):
         f["faq_specific"],
         (f"Comment reprendre la liste des {f['nouns']} de mes clients ?",
          "Avec l'import Excel en libre-service, ou dans « Parc du site » : vous collez le tableau copié dans un ancien rapport (Word, PDF ou Excel) et les colonnes sont reconnues. L'import de vos fichiers fait partie de la mise en route à distance, qui est comprise. Une reprise complexe (ancien logiciel, gros volumes, papier) se fait sur devis."),
+        (f"Faut-il réétiqueter les {f['nouns']} ?",
+         "Non. Firovia lit les étiquettes déjà posées, en QR code ou en code-barres, y compris celles d'un ancien prestataire : au premier passage, le technicien les scanne et les associe aux appareils. Sans étiquette, il retrouve chaque appareil par son repère ou son emplacement."),
         ("Faut-il installer une application ?",
          "Non. Firovia s'ouvre dans le navigateur du téléphone (iPhone ou Android) et s'ajoute à l'écran d'accueil. Les contrôles s'enregistrent même sans réseau."),
     ]
@@ -559,7 +561,7 @@ def page(f):
         <li><strong>{fr("Repère et emplacement")}</strong>{fr(f" : {f['mock']['rep']}, la zone (bâtiment, étage, canton…) et l'emplacement précis, avec une photo de repérage.")}</li>
         <li><strong>Caractéristiques</strong>{fr(f" : {f['attrs']}, la marque et l'année.")}</li>
         <li><strong>{fr(extra_t)}</strong>{fr(" : " + extra_p)}</li>
-        <li><strong>{fr("Étiquettes QR")}</strong>{fr(" imprimées depuis Firovia sur planches autocollantes A4, avec des cases « Date de passage » à remplir au stylo, au nom de votre entreprise ou du client.")}</li>
+        <li><strong>{fr("Étiquettes QR")}</strong>{fr(" imprimées depuis Firovia sur planches autocollantes A4, avec des cases « Date de passage » à remplir au stylo, au nom de votre entreprise ou du client. Les étiquettes déjà posées (QR code ou code-barres, même d'un ancien prestataire) se scannent aussi : rien à réimprimer.")}</li>
         <li><strong>{fr("Reprise de votre parc")}</strong>{fr(" : import Excel en libre-service, ou « Parc du site », où vous collez le tableau d'un ancien rapport pour remplir les zones et les emplacements en une fois.")}</li>
       </ul>
       {blog}
