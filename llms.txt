@@ -36,6 +36,7 @@
 
 ## Guides
 
+- [Exemple de rapport de vérification incendie](https://firovia.fr/exemple-rapport-verification-incendie): un rapport complet en PDF (données fictives) pour extincteurs, RIA, BAES et désenfumage, ce qu'un rapport doit contenir et les erreurs à éviter.
 - [Logiciel de maintenance incendie : comment choisir](https://firovia.fr/blog/logiciel-maintenance-incendie-comment-choisir-2026): les critères pour choisir un logiciel quand on est une PME de maintenance incendie.
 - [Passer du papier au logiciel](https://firovia.fr/blog/passer-du-papier-au-logiciel-maintenance-incendie): la méthode en 5 étapes pour quitter le papier sans tout ressaisir.
 - [Vérification des extincteurs](https://firovia.fr/blog/verification-extincteurs-annuelle): ce que contrôle la vérification annuelle des extincteurs, la réglementation (Code du travail, ERP) et les échéances à 5, 10 et 20 ans.
