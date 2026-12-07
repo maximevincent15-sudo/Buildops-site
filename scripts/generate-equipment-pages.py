@@ -199,7 +199,7 @@ FAMILIES = [
         "mock": {"rep": "CS-01", "fam": "Colonnes sèches", "zone": "Bâtiment A", "loc": "Façade rue, côté entrée", "meta": "DN 65 · 6 prises"},
         "faq_specific": ("Peut-on suivre plusieurs colonnes sur un même immeuble ?", "Oui. Chaque colonne a son repère et sa zone (bâtiment, cage d'escalier). Le rapport les liste une par une, avec le résultat de chacune."),
         "apsad": None,
-        "blog": None,
+        "blog": ("/blog/verification-colonnes-seches", "ce que contrôle la vérification des colonnes sèches"),
     },
 ]
 
