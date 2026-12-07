@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<title>Vérification des BAES : tests mensuels, autonomie et visite de maintenance — Firovia</title>
+<meta name="description" content="Ce que disent les textes sur l'éclairage de sécurité, les tests à faire chaque mois et tous les six mois, ce que le technicien contrôle sur chaque bloc et les anomalies fréquentes."/>
+<meta name="keywords" content="vérification BAES, maintenance BAES, test BAES mensuel, autonomie BAES, éclairage de sécurité, bloc autonome d'éclairage de sécurité, SATI, EC 14, arrêté du 14 décembre 2011, logiciel maintenance incendie"/>
+<meta name="author" content="Firovia"/>
+<link rel="canonical" href="https://firovia.fr/blog/verification-baes-eclairage-securite"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Firovia"/>
+<meta property="og:url" content="https://firovia.fr/blog/verification-baes-eclairage-securite"/>
+<meta property="og:title" content="Vérification des BAES : tests mensuels, autonomie et visite de maintenance"/>
+<meta property="og:description" content="Les tests imposés par les textes, ce que le technicien contrôle sur chaque bloc et les anomalies à repérer."/>
+<meta property="og:image" content="https://firovia.fr/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="article:published_time" content="2026-12-07"/>
+<meta property="article:author" content="Firovia"/>
+<meta property="article:section" content="Terrain"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Vérification des BAES : tests mensuels, autonomie et visite de maintenance"/>
+<meta name="twitter:description" content="Les tests imposés par les textes, ce que le technicien contrôle sur chaque bloc et les anomalies à repérer."/>
+<meta name="twitter:image" content="https://firovia.fr/og-image.jpg"/>
+
+<!-- Schema.org Article + FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vérification des BAES : tests mensuels, autonomie et visite de maintenance",
+  "description": "Ce que disent les textes sur l'éclairage de sécurité, les tests à faire chaque mois et tous les six mois, ce que le technicien contrôle sur chaque bloc et les anomalies fréquentes.",
+  "image": "https://firovia.fr/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "url": "https://firovia.fr/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://firovia.fr/og-image.png"
+    }
+  },
+  "datePublished": "2026-12-07",
+  "dateModified": "2026-12-07",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://firovia.fr/blog/verification-baes-eclairage-securite"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "À quelle fréquence faut-il tester les BAES ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une fois par mois pour le passage en fonctionnement et l'allumage de toutes les lampes, et une fois tous les six mois pour l'autonomie d'au moins une heure. C'est ce que prévoient l'article EC 14 du règlement de sécurité des ERP et l'article 11 de l'arrêté du 14 décembre 2011 pour les lieux de travail."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui doit faire les tests des BAES ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'exploitant de l'ERP ou l'employeur. Il peut les faire lui-même, les confier à une entreprise de maintenance, ou s'appuyer sur des blocs à test automatique (SATI). Dans tous les cas, les résultats doivent être notés dans le registre."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qu'est-ce qu'un BAES SATI ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Un bloc équipé d'un système automatique de test intégré, conforme à la norme NF C 71-820. Il fait lui-même les tests de fonctionnement et d'autonomie et signale un défaut par ses voyants. Il faut quand même regarder ces voyants et noter les résultats."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle autonomie doit avoir un BAES ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Au moins une heure. L'arrêté du 14 décembre 2011 fixe une autonomie assignée d'au moins une heure pour les sources de sécurité des lieux de travail, et l'article EC 14 demande de vérifier cette autonomie d'une heure tous les six mois dans les ERP."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il noter les tests des BAES dans le registre ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Dans les ERP, les opérations et leurs résultats sont consignés dans le registre de sécurité (article EC 14). Dans les lieux de travail, le résultat est mentionné sur le registre prévu par le Code du travail, avec une notice descriptive des conditions de maintenance annexée."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link href="/fonts/fonts.css" rel="stylesheet"/>
+
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#F2F3F5;--bg2:#E6E8EC;--bg3:#D8DCE4;
+  --ink:#1C2130;--ink2:#5A6070;--ink3:#9AA0AE;
+  --acc:#3A5CA8;--acc2:#5578C8;--acc-lt:#E8EEF8;
+  --wht:#F8F9FB;
+  --brd:rgba(28,33,48,.10);--brd2:rgba(28,33,48,.18);
+  --grn:#2E7D5E;--grn-lt:#D4EDE5;
+  --red:#A83A3A;--red-lt:#FDEAEA;
+  --org:#C45A1A;--org-lt:#F5E0D0;
+  --r:10px;--rlg:18px;
+}
+html{scroll-behavior:smooth;}
+html,body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;letter-spacing:-.5px;}
+a{text-decoration:none;color:inherit;cursor:pointer;}
+
+#topnav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:.85rem 4%;background:rgba(242,243,245,.95);backdrop-filter:blur(14px);border-bottom:.5px solid var(--brd);}
+.logo{display:flex;align-items:center;gap:9px;cursor:pointer;}
+.logo-txt{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--ink);}
+.logo-txt span{color:var(--acc);}
+.nav-links{display:flex;gap:1.8rem;list-style:none;}
+.nav-links a{font-size:.88rem;color:var(--ink2);font-weight:500;}
+.nav-links a:hover{color:var(--ink);}
+.nav-links a.active{color:var(--ink);font-weight:600;}
+.nav-r{display:flex;gap:.6rem;align-items:center;}
+.btn-sm{display:inline-block;padding:.48rem 1.1rem;border-radius:100px;font-size:.85rem;font-weight:500;cursor:pointer;border:1px solid var(--brd2);background:transparent;color:var(--ink);transition:background .15s;}
+.btn-sm:hover{background:var(--bg2);}
+.btn-sm.acc{background:var(--acc);color:white;border-color:var(--acc);}
+.btn-sm.acc:hover{background:var(--acc2);}
+@media(max-width:720px){.nav-links{display:none;}}
+
+main{padding-top:80px;padding-bottom:40px;}
+.container{max-width:760px;margin:0 auto;padding:0 4%;}
+
+.crumb{padding:24px 0 0;font-size:.82rem;color:var(--ink3);}
+.crumb a{color:var(--ink2);}
+.crumb a:hover{color:var(--acc);}
+.crumb span{margin:0 8px;color:var(--ink3);}
+
+.art-head{padding:32px 0 40px;border-bottom:1px solid var(--brd);}
+.art-meta{display:flex;gap:12px;align-items:center;margin-bottom:18px;flex-wrap:wrap;}
+.art-cat{font-size:.72rem;font-weight:700;color:var(--acc);background:var(--acc-lt);padding:4px 10px;border-radius:100px;letter-spacing:.6px;text-transform:uppercase;}
+.art-date,.art-read{font-size:.85rem;color:var(--ink3);}
+.art-read::before{content:"·";margin-right:8px;}
+.art-head h1{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800;line-height:1.15;margin-bottom:18px;}
+.art-lede{font-size:1.12rem;color:var(--ink2);line-height:1.65;}
+
+.toc{background:white;border:1px solid var(--brd);border-radius:var(--rlg);padding:24px 28px;margin:40px 0;}
+.toc-title{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:var(--ink3);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;}
+.toc ol{list-style:none;counter-reset:toc;padding-left:0;}
+.toc ol li{counter-increment:toc;padding:6px 0;font-size:.92rem;}
+.toc ol li::before{content:counter(toc) ".";color:var(--acc);font-weight:700;margin-right:10px;}
+.toc a{color:var(--ink2);transition:color .15s;}
+.toc a:hover{color:var(--acc);}
+
+.content{padding:24px 0 48px;}
+.content h2{font-size:1.7rem;font-weight:800;line-height:1.2;margin:48px 0 16px;}
+.content h2:first-child{margin-top:24px;}
+.content h3{font-family:'Inter',sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:0;margin:32px 0 12px;color:var(--ink);}
+.content p{color:var(--ink);font-size:1.02rem;line-height:1.75;margin-bottom:18px;}
+.content p strong{font-weight:700;color:var(--ink);}
+.content ul,.content ol{margin:18px 0 24px;padding-left:0;list-style:none;}
+.content ul li{position:relative;padding-left:26px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ul li::before{content:"";position:absolute;left:4px;top:.65rem;width:8px;height:8px;background:var(--acc);border-radius:50%;}
+.content ol{counter-reset:ol;}
+.content ol li{counter-increment:ol;position:relative;padding-left:36px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ol li::before{content:counter(ol);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--acc-lt);color:var(--acc);font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center;}
+.content a{color:var(--acc);font-weight:500;text-decoration:underline;text-decoration-color:rgba(58,92,168,.3);text-underline-offset:3px;}
+.content a:hover{text-decoration-color:var(--acc);}
+
+.callout{background:white;border:1px solid var(--brd);border-left:4px solid var(--acc);border-radius:var(--r);padding:18px 22px;margin:24px 0;font-size:.95rem;color:var(--ink2);}
+.callout strong{color:var(--ink);}
+.callout.warn{border-left-color:var(--org);background:var(--org-lt);color:#7a3d12;}
+.callout.warn strong{color:#5a2c0d;}
+.callout.tip{border-left-color:var(--grn);background:var(--grn-lt);color:#1f5a44;}
+.callout.tip strong{color:#143828;}
+
+.cmp-table{width:100%;background:white;border:1px solid var(--brd);border-radius:var(--rlg);overflow:hidden;margin:28px 0;font-size:.92rem;border-collapse:collapse;}
+.cmp-table th,.cmp-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--brd);}
+.cmp-table th{background:var(--bg2);font-weight:700;font-size:.82rem;letter-spacing:.4px;color:var(--ink);text-transform:uppercase;}
+.cmp-table td{color:var(--ink2);}
+.cmp-table tr:last-child td{border-bottom:none;}
+.cmp-table td:first-child{font-weight:600;color:var(--ink);}
+
+.faq{padding:32px 0;}
+.faq-item{background:white;border:1px solid var(--brd);border-radius:var(--r);padding:20px 24px;margin-bottom:12px;}
+.faq-item h3{font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin:0 0 8px;color:var(--ink);}
+.faq-item p{color:var(--ink2);font-size:.95rem;line-height:1.65;margin:0;}
+
+.cta-box{background:var(--ink);color:white;border-radius:var(--rlg);padding:40px;margin:48px 0;text-align:center;}
+.cta-box h2{font-size:1.55rem;font-weight:800;margin-bottom:10px;color:white;}
+.cta-box p{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:22px;}
+.cta-box .btn-cta{display:inline-block;background:white;color:var(--ink);padding:13px 28px;border-radius:100px;font-weight:600;font-size:.95rem;transition:transform .15s;text-decoration:none;}
+.cta-box .btn-cta:hover{transform:translateY(-1px);}
+
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;color:var(--acc);font-weight:600;margin-top:32px;}
+.back-link::before{content:"←";transition:transform .2s;}
+.back-link:hover::before{transform:translateX(-3px);}
+
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:48px 4% 28px;font-size:.88rem;}
+.footer-inner{max-width:1200px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-logo{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:white;margin-bottom:10px;}
+.footer-logo span{color:var(--acc2);}
+.footer-tagline{color:rgba(255,255,255,.55);font-size:.85rem;line-height:1.6;max-width:280px;}
+.footer-col h4{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:white;margin-bottom:12px;letter-spacing:1px;text-transform:uppercase;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.footer-col a{color:rgba(255,255,255,.6);transition:color .2s;}
+.footer-col a:hover{color:white;}
+.footer-bot{padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:rgba(255,255,255,.4);font-size:.78rem;}
+@media(max-width:720px){
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .toc{padding:18px 20px;}
+  .cmp-table{font-size:.82rem;}
+  .cmp-table th,.cmp-table td{padding:10px 12px;}
+}
+</style>
+</head>
+<!-- NAV -->
+<header id="topnav">
+  <a href="/" class="logo"><span class="logo-txt"><span>Fir</span>ovia</span></a>
+  <nav class="nav-links">
+    <a href="/#features">Fonctionnalités</a>
+    <a href="/#pour-qui">Pour qui</a>
+    <a href="/#tarifs">Tarifs</a>
+    <a href="/blog" class="active">Blog</a>
+    <a href="/#faq">FAQ</a>
+  </nav>
+  <div class="nav-r">
+    <a href="https://app.firovia.fr/auth" class="btn-sm">Connexion</a>
+    <a href="/essai-gratuit" class="btn-sm acc">Essai gratuit</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <nav class="crumb">
+      <a href="/">Accueil</a><span>›</span><a href="/blog">Blog</a><span>›</span>Vérification des BAES
+    </nav>
+
+    <header class="art-head">
+      <div class="art-meta">
+        <span class="art-cat">Terrain</span>
+        <span class="art-date">Publié le 7 décembre 2026</span>
+        <span class="art-read">8 min de lecture</span>
+      </div>
+      <h1>Vérification des BAES : tests mensuels, autonomie et visite de maintenance</h1>
+      <p class="art-lede">
+        Un bloc de secours reste allumé en veille pendant des années, au-dessus d'une porte ou dans un couloir. Le jour d'une coupure de courant pendant un incendie, c'est lui qui montre la sortie dans la fumée et dans le noir, pendant au moins une heure. Encore faut-il que sa batterie tienne. Voici ce que disent les textes, les tests à faire chaque mois et tous les six mois, et ce que le technicien contrôle sur chaque bloc.
+      </p>
+    </header>
+
+    <nav class="toc">
+      <div class="toc-title">Sommaire</div>
+      <ol>
+        <li><a href="#principe">L'éclairage de sécurité en deux mots</a></li>
+        <li><a href="#reglementation">Ce que disent les textes</a></li>
+        <li><a href="#controles">Ce que le technicien vérifie, bloc par bloc</a></li>
+        <li><a href="#batteries">Batteries et lampes : quand remplacer</a></li>
+        <li><a href="#anomalies">Les anomalies les plus fréquentes</a></li>
+        <li><a href="#rapport">Le rapport et le registre</a></li>
+        <li><a href="#terrain">Sur le terrain : nos conseils</a></li>
+        <li><a href="#faq-section">Questions fréquentes</a></li>
+      </ol>
+    </nav>
+
+    <article class="content">
+
+      <h2 id="principe">L'éclairage de sécurité en deux mots</h2>
+
+      <p>
+        Quand le courant est coupé, l'éclairage de sécurité prend le relais pour permettre l'évacuation. Il a deux rôles :
+      </p>
+
+      <ul>
+        <li><strong>L'éclairage d'évacuation</strong> : les blocs placés au-dessus des portes et le long des chemins de sortie, avec leur pictogramme, pour montrer le chemin.</li>
+        <li><strong>L'éclairage d'ambiance, ou antipanique</strong> : dans les grandes salles, il donne assez de lumière pour éviter la panique et permettre de se diriger.</li>
+      </ul>
+
+      <p>
+        Il fonctionne soit avec des <strong>blocs autonomes</strong> (les BAES, chacun avec sa propre batterie), soit avec une <strong>source centralisée</strong> : une batterie unique qui alimente des luminaires. Dans les logements, on parle de BAEH. Cet article porte surtout sur les BAES, de loin les plus répandus chez les clients des entreprises de maintenance.
+      </p>
+
+      <h2 id="reglementation">Ce que disent les textes</h2>
+
+      <p>Les deux textes de référence prévoient les mêmes tests :</p>
+
+      <ul>
+        <li><strong>Établissements recevant du public (ERP)</strong> : l'article EC 14 du règlement de sécurité (arrêté du 25 juin 1980) demande à l'exploitant de s'assurer, <strong>une fois par mois</strong>, du passage en fonctionnement en cas de coupure et de l'allumage de toutes les lampes, ainsi que de la commande de mise au repos à distance et du retour automatique en veille ; et, <strong>une fois tous les six mois</strong>, de l'autonomie d'au moins une heure. Les opérations et leurs résultats sont consignés dans le registre de sécurité.</li>
+        <li><strong>Lieux de travail</strong> : l'arrêté du 14 décembre 2011 fixe une autonomie assignée d'au moins une heure (article 7) et impose à l'employeur les mêmes vérifications, chaque mois et tous les six mois (article 11). Le résultat est mentionné sur le registre prévu par le Code du travail, avec une notice descriptive des conditions de maintenance en annexe.</li>
+        <li><strong>Les blocs à test automatique</strong> : dans les deux cas, ces tests peuvent être faits automatiquement par des BAES équipés d'un système automatique de test intégré (SATI), conforme à la norme NF C 71-820.</li>
+      </ul>
+
+      <table class="cmp-table">
+        <thead>
+          <tr><th>Quand</th><th>Quoi</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Chaque mois</td><td>Passage en fonctionnement en cas de coupure et allumage de toutes les lampes. Commande de mise au repos à distance et retour automatique en veille.</td></tr>
+          <tr><td>Tous les six mois</td><td>Autonomie d'au moins une heure.</td></tr>
+          <tr><td>À chaque fois</td><td>Résultats notés dans le registre.</td></tr>
+          <tr><td>En pratique, chaque année</td><td>Une visite de maintenance complète par un professionnel : contrôle de chaque bloc, remplacement de ce qui est usé, mise à jour du registre.</td></tr>
+        </tbody>
+      </table>
+
+      <p>
+        Les textes ne fixent pas de visite annuelle. Mais un exploitant fait rarement lui-même des tests mensuels sur des dizaines de blocs : il les confie souvent à son entreprise de maintenance, ou s'équipe de blocs SATI et fait passer un professionnel une fois par an. Les tests sont alors notés dans le <a href="/blog/registre-apsad-loi-francaise-2026">registre de sécurité</a>.
+      </p>
+
+      <div class="callout warn">
+        <strong>À vérifier pour chaque site :</strong> le nombre, le type et l'emplacement des blocs dépendent de l'établissement, de ses locaux et de ses chemins d'évacuation. Le contrat de maintenance doit dire clairement qui fait les tests mensuels et semestriels : l'exploitant, l'entreprise de maintenance, ou les blocs SATI.
+      </div>
+
+      <h2 id="controles">Ce que le technicien vérifie, bloc par bloc</h2>
+
+      <h3>En veille, avant l'essai</h3>
+      <ul>
+        <li>Le <strong>voyant de présence secteur</strong> est allumé : le bloc est alimenté et charge sa batterie.</li>
+        <li>Pour un bloc SATI, les <strong>voyants de défaut</strong> : batterie, lampe, ou défaut de test.</li>
+        <li>Le <strong>pictogramme</strong> est présent, lisible et dans le bon sens (la flèche indique la bonne sortie).</li>
+        <li>Le <strong>diffuseur</strong> est propre et intact, et le bloc est <strong>bien fixé</strong>.</li>
+        <li>Le bloc est <strong>visible</strong> : pas masqué par une enseigne, du stockage ou une cloison ajoutée depuis la dernière visite.</li>
+      </ul>
+
+      <h3>L'essai de fonctionnement</h3>
+      <ul>
+        <li>Couper l'alimentation normale du circuit, ou lancer l'autotest : chaque bloc doit <strong>s'allumer</strong>.</li>
+        <li>Vérifier l'<strong>allumage de toutes les lampes</strong>, et limiter l'essai au temps du contrôle visuel.</li>
+        <li>Tester la <strong>télécommande de mise au repos</strong>, puis vérifier le <strong>retour automatique en veille</strong> au rétablissement du courant.</li>
+      </ul>
+
+      <h3>L'autonomie</h3>
+      <ul>
+        <li>Sur un test d'autonomie, vérifier que chaque bloc tient <strong>au moins une heure</strong>. Un bloc qui s'éteint avant a une batterie à remplacer.</li>
+        <li>Pour un bloc SATI, lire le <strong>résultat du dernier test automatique</strong> sur ses voyants.</li>
+      </ul>
+
+      <p>
+        Le technicien note le résultat de chaque bloc : conforme, ou à traiter avec l'action à prévoir (batterie, lampe, pictogramme, remplacement du bloc).
+      </p>
+
+      <h2 id="batteries">Batteries et lampes : quand remplacer</h2>
+
+      <ul>
+        <li><strong>Les batteries</strong> ont une durée de vie limitée, de quelques années selon la technologie et le fabricant. La notice indique quand les remplacer. Le test d'autonomie est le meilleur indicateur : un bloc qui ne tient plus l'heure doit être traité, même si sa batterie est récente.</li>
+        <li><strong>Les lampes</strong> : l'arrêté du 14 décembre 2011 demande au chef d'établissement de disposer en permanence de lampes de rechange des modèles utilisés (article 12). Les blocs à LED ont en général des lampes beaucoup plus durables.</li>
+        <li><strong>Le bloc entier</strong> : quand les pièces ne se trouvent plus, ou quand un bloc ancien accumule les défauts, le remplacer coûte souvent moins cher que de le réparer.</li>
+      </ul>
+
+      <div class="callout">
+        <strong>Le bon réflexe :</strong> noter pour chaque bloc la date du dernier remplacement de batterie. Elle permet de prévoir les remplacements de l'année et d'arriver avec le bon matériel ou un devis prêt.
+      </div>
+
+      <h2 id="anomalies">Les anomalies les plus fréquentes</h2>
+
+      <ul>
+        <li><strong>Une autonomie insuffisante</strong> : le bloc s'éteint avant l'heure, la batterie est à remplacer.</li>
+        <li><strong>Un voyant secteur éteint</strong> : le bloc n'est plus alimenté, ou il est en défaut.</li>
+        <li><strong>Une lampe qui ne s'allume pas</strong> à l'essai.</li>
+        <li><strong>Un défaut signalé par un bloc SATI</strong> que personne n'a relevé depuis des mois.</li>
+        <li><strong>Un pictogramme absent, abîmé ou dans le mauvais sens</strong>, souvent après un réaménagement.</li>
+        <li><strong>Un bloc masqué</strong> par une enseigne, du stockage ou une cloison.</li>
+        <li><strong>Une télécommande de mise au repos</strong> absente ou qui ne fonctionne plus.</li>
+        <li><strong>Un bloc arraché ou cassé</strong>, dans les parkings et les zones de passage.</li>
+      </ul>
+
+      <p>
+        Chaque anomalie mérite une photo, l'action recommandée et une priorité. C'est ce qui permet au client de comprendre l'urgence, et à l'entreprise de maintenance de préparer le devis de remplacement.
+      </p>
+
+      <h2 id="rapport">Le rapport et le registre</h2>
+
+      <p>
+        Un bon rapport de vérification des BAES se lit en deux minutes. Il donne, <strong>bloc par bloc</strong> : le repère (BAES-01, BAES-02…), l'emplacement, le type (évacuation ou ambiance), la technologie (standard ou SATI), le résultat de l'essai et de l'autonomie, les opérations faites et les anomalies avec photo. En tête, une synthèse : combien de blocs contrôlés, combien conformes, combien à traiter.
+      </p>
+
+      <p>
+        Le client le signe et en garde une copie. Les résultats sont reportés dans son registre, avec la notice de maintenance de l'installation dans les lieux de travail. Les anomalies deviennent des points à traiter, suivis jusqu'à leur levée.
+      </p>
+
+      <h2 id="terrain">Sur le terrain : nos conseils</h2>
+
+      <ul>
+        <li><strong>Repérez chaque bloc par zone</strong> : sur un site de deux cents blocs, « couloir du premier » ne suffit pas. Un repère, une zone ou un étage et une photo de repérage font gagner du temps à chaque visite.</li>
+        <li><strong>Prévenez l'exploitant avant de couper</strong> un circuit, et travaillez zone par zone.</li>
+        <li><strong>Faites le test d'autonomie hors des heures d'ouverture</strong> quand c'est possible : après le test, les blocs doivent avoir le temps de se recharger avant le retour du public.</li>
+        <li><strong>Lisez les voyants des blocs SATI</strong> à chaque passage : un défaut affiché depuis des mois est une anomalie à signaler.</li>
+        <li><strong>Emportez quelques batteries et pictogrammes</strong> des modèles présents sur le site, pour lever les petites anomalies sans repasser.</li>
+      </ul>
+
+      <div class="callout tip">
+        <strong>💡 Le cas Firovia :</strong> dans Firovia, chaque bloc a sa fiche (type, technologie standard, SATI ou adressable, flux lumineux), son repère et sa zone. Sur un gros site, le technicien filtre par étage et n'affiche que les blocs qui restent à contrôler. Il coche la liste de contrôle sur son téléphone, note le remplacement de batterie et prend une photo, même sans réseau. Le rapport et le registre partent signés à la fin de la visite. <a href="/logiciel-maintenance-baes">Voir le logiciel pour les BAES</a>.
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-box">
+        <h2>Vos vérifications de BAES, notées sur place</h2>
+        <p>Liste de contrôle sur le téléphone, photos, rapport et registre envoyés au client à la fin de la visite. 49 € HT par technicien et par mois, 14 jours d'essai gratuit.</p>
+        <a href="/essai-gratuit" class="btn-cta">Démarrer l'essai gratuit →</a>
+      </div>
+
+      <h2 id="faq-section">Questions fréquentes</h2>
+
+      <div class="faq">
+        <div class="faq-item">
+          <h3>À quelle fréquence faut-il tester les BAES ?</h3>
+          <p>Une fois par mois pour le passage en fonctionnement et l'allumage de toutes les lampes, et une fois tous les six mois pour l'autonomie d'au moins une heure. C'est ce que prévoient l'article EC 14 du règlement de sécurité des ERP et l'article 11 de l'arrêté du 14 décembre 2011 pour les lieux de travail.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Qui doit faire les tests des BAES ?</h3>
+          <p>L'exploitant de l'ERP ou l'employeur. Il peut les faire lui-même, les confier à une entreprise de maintenance, ou s'appuyer sur des blocs à test automatique (SATI). Dans tous les cas, les résultats doivent être notés dans le registre.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Qu'est-ce qu'un BAES SATI ?</h3>
+          <p>Un bloc équipé d'un système automatique de test intégré, conforme à la norme NF C 71-820. Il fait lui-même les tests de fonctionnement et d'autonomie et signale un défaut par ses voyants. Il faut quand même regarder ces voyants et noter les résultats.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Quelle autonomie doit avoir un BAES ?</h3>
+          <p>Au moins une heure. L'arrêté du 14 décembre 2011 fixe une autonomie assignée d'au moins une heure pour les sources de sécurité des lieux de travail, et l'article EC 14 demande de vérifier cette autonomie d'une heure tous les six mois dans les ERP.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Faut-il noter les tests des BAES dans le registre ?</h3>
+          <p>Oui. Dans les ERP, les opérations et leurs résultats sont consignés dans le registre de sécurité (article EC 14). Dans les lieux de travail, le résultat est mentionné sur le registre prévu par le Code du travail, avec une notice descriptive des conditions de maintenance annexée.</p>
+        </div>
+
+      </div>
+
+      <a href="/blog" class="back-link">Retour au blog</a>
+
+    </article>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><span>Fir</span>ovia</div>
+        <p class="footer-tagline">Le logiciel de gestion pour les PME de maintenance en sécurité incendie. Conçu en France, données hébergées en France.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="/#features">Fonctionnalités</a></li>
+          <li><a href="/#tarifs">Tarifs</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/essai-gratuit">Essai gratuit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/securite">Sécurité &amp; RGPD</a></li>
+          <li><a href="mailto:contact@firovia.fr">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="/mentions-legales">Mentions légales</a></li>
+          <li><a href="/cgu">CGU</a></li>
+          <li><a href="/cgv">CGV</a></li>
+          <li><a href="/confidentialite">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <div>© 2026 Firovia · SIREN 106 429 749 · Logiciel de gestion maintenance sécurité incendie</div>
+      <div>Conçu en France · Données hébergées en France</div>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/origine.js" defer></script>
+<script src="/js/mesure.js" defer></script>
+</body>
+</html>

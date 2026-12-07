@@ -117,7 +117,7 @@ FAMILIES = [
         "mock": {"rep": "BAES-12", "fam": "BAES", "zone": "Niveau 1", "loc": "Sortie escalier est", "meta": "Évacuation · SATI · 45 lm"},
         "faq_specific": ("Les BAES à autotest (SATI) sont-ils pris en compte ?", "Oui. La technologie de chaque bloc est notée dans sa fiche (standard, SATI, adressable), et la liste de contrôle prévoit l'essai par autotest ou par test manuel."),
         "apsad": None,
-        "blog": None,
+        "blog": ("/blog/verification-baes-eclairage-securite", "les tests et la visite de maintenance des BAES"),
     },
     {
         "slug": "logiciel-maintenance-desenfumage",
