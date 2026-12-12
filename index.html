@@ -6,7 +6,6 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
 <title>Firovia — Logiciel de gestion maintenance sécurité incendie</title>
 <meta name="description" content="Firovia : le SaaS de gestion pour les PME de maintenance en sécurité incendie. Planning, rapports sur téléphone appareil par appareil, registres, devis et factures, depuis le bureau et le terrain."/>
-<meta name="keywords" content="maintenance incendie, SaaS BTP, gestion interventions, registre de sécurité, planning techniciens, rapport contrôle incendie, extincteurs RIA SSI"/>
 <meta name="author" content="Firovia"/>
 <link rel="canonical" href="https://firovia.fr/"/>
 
@@ -1225,7 +1224,7 @@ footer{
       <span class="underline">enfin <span class="serif">organisées.</span></span>
     </h1>
     <p class="hero-sub">
-      Planning, rapports terrain signés et registres prêts pour vos audits APSAD au même endroit.
+      Planning, rapports terrain signés et registres à jour, au même endroit.
       Conçu pour les PME qui veulent arrêter de jongler entre Excel, mails et papier.
     </p>
     <div class="hero-actions">
@@ -1308,7 +1307,7 @@ footer{
       <div class="numcard">
         <div class="numcard-num">03</div>
         <h3>TPE et PME, 1 à 20 techniciens</h3>
-        <p>Artisan seul ou équipe en croissance : 49 € HT par technicien et par mois, comptes bureau inclus, sans la complexité d'un ERP.</p>
+        <p>Artisan ou équipe en croissance : 49 € HT par technicien et par mois (minimum 2), comptes bureau inclus, sans la complexité d'un ERP.</p>
         <div class="numcard-arrow">→</div>
       </div>
       <div class="numcard">
@@ -1596,7 +1595,7 @@ footer{
         <div class="plan-techs">👤 Minimum 2 techniciens · 2 comptes bureau inclus</div>
         <ul class="plan-feats">
           <li>Planning + rapports terrain mobile</li>
-          <li>Registres prêts pour vos audits APSAD</li>
+          <li>Registres à jour, prêts à présenter lors des contrôles</li>
           <li>Visites préventives programmées automatiquement</li>
           <li>Contrats de maintenance : échéances, révision, facturation du mois en un clic</li>
           <li>Alertes échéances</li>
@@ -1704,7 +1703,7 @@ footer{
           <span class="faq-toggle"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
         </summary>
         <div class="faq-a">
-          Données hébergées en France : base de données et fichiers à Paris (Supabase), application servie depuis l'Europe (Vercel), nom de domaine chez OVH France. Chiffrement TLS 1.3 + AES-256 au repos. Isolation multi-tenant par PostgreSQL Row Level Security : il est techniquement impossible qu'une autre entreprise accède à vos données. Sauvegardes quotidiennes 7 jours. Voir notre page <a href="/securite" style="color:var(--acc);font-weight:500;">Sécurité</a> pour le détail.
+          Données hébergées en France : base de données et fichiers à Paris (Supabase), application servie depuis l'Europe (Vercel), nom de domaine chez OVH France. Chiffrement TLS 1.3 + AES-256 au repos. Chaque entreprise ne voit que ses propres données : le cloisonnement est contrôlé par la base de données à chaque accès (PostgreSQL Row Level Security). Sauvegardes quotidiennes 7 jours. Voir notre page <a href="/securite" style="color:var(--acc);font-weight:500;">Sécurité</a> pour le détail.
         </div>
       </details>
 
@@ -2146,5 +2145,6 @@ Cal.ns.demo("ui", {"hideEventTypeDetails":false,"layout":"month_view"});
 
 <script src="/js/origine.js" defer></script>
 <script src="/js/mesure.js" defer></script>
+<script src="/js/aide.js" defer></script>
 </body>
 </html>
