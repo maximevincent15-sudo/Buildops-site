@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<title>Vérification des RIA : ce que disent les textes et ce que contrôle le technicien — Firovia</title>
+<meta name="description" content="Robinets d'incendie armés : ce que prévoient le Code du travail et le règlement des ERP, ce que le technicien contrôle sur chaque poste, la pression à mesurer et les anomalies fréquentes."/>
+<meta name="keywords" content="vérification RIA, robinet d'incendie armé, maintenance RIA, contrôle RIA annuel, pression RIA 2,5 bars, NF S 62-201, NF EN 671-3, APSAD R5, MS 14, MS 17, R4227-39, logiciel maintenance incendie"/>
+<meta name="author" content="Firovia"/>
+<link rel="canonical" href="https://firovia.fr/blog/verification-ria-robinet-incendie-arme"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Firovia"/>
+<meta property="og:url" content="https://firovia.fr/blog/verification-ria-robinet-incendie-arme"/>
+<meta property="og:title" content="Vérification des RIA : textes, contrôles et anomalies"/>
+<meta property="og:description" content="Ce que prévoient les textes, ce que le technicien contrôle sur chaque poste et les anomalies à repérer."/>
+<meta property="og:image" content="https://firovia.fr/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="article:published_time" content="2026-12-17"/>
+<meta property="article:author" content="Firovia"/>
+<meta property="article:section" content="Terrain"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Vérification des RIA : textes, contrôles et anomalies"/>
+<meta name="twitter:description" content="Ce que prévoient les textes, ce que le technicien contrôle sur chaque poste et les anomalies à repérer."/>
+<meta name="twitter:image" content="https://firovia.fr/og-image.jpg"/>
+
+<!-- Schema.org Article + FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vérification des RIA : ce que disent les textes et ce que contrôle le technicien",
+  "description": "Robinets d'incendie armés : ce que prévoient le Code du travail et le règlement des ERP, ce que le technicien contrôle sur chaque poste, la pression à mesurer et les anomalies fréquentes.",
+  "image": "https://firovia.fr/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "url": "https://firovia.fr/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://firovia.fr/og-image.png"
+    }
+  },
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://firovia.fr/blog/verification-ria-robinet-incendie-arme"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "À quelle fréquence faut-il vérifier les RIA ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le Code du travail demande que la consigne de sécurité incendie prévoie des essais et visites périodiques du matériel, au moins tous les six mois pour les exercices et essais (article R4227-39). En pratique, une entreprise de maintenance vérifie les RIA chaque année, selon les normes NF S 62-201 et NF EN 671-3, et fait éprouver chaque tuyau à sa pression maximale de service tous les cinq ans."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle pression minimale pour un RIA ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans les établissements recevant du public, la pression minimale de fonctionnement ne doit pas être inférieure à 2,5 bars au robinet d'incendie armé le plus défavorisé. Un manomètre avec robinet à trois voies est installé près de ce RIA pour la contrôler (article MS 17)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que veulent dire DN 19/6, DN 25/8 et DN 33/12 ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est la désignation des RIA prévue par l'article MS 14 : le diamètre nominal du tuyau (19, 25 ou 33 mm) puis, après la barre, le diamètre de l'ajutage équivalent de la lance, en millimètres."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il numéroter les RIA ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui dans les établissements recevant du public : les robinets d'incendie armés doivent être numérotés en une série unique (article MS 14). Ce numéro sert aussi de repère dans le rapport et le registre."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Une armoire de RIA peut-elle être fermée à clé ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non dans les établissements recevant du public : si les RIA sont placés dans des armoires ou des coffrets, ceux-ci doivent être signalés et ne pas comporter de dispositif de condamnation (article MS 15)."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link href="/fonts/fonts.css" rel="stylesheet"/>
+
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#F2F3F5;--bg2:#E6E8EC;--bg3:#D8DCE4;
+  --ink:#1C2130;--ink2:#5A6070;--ink3:#9AA0AE;
+  --acc:#3A5CA8;--acc2:#5578C8;--acc-lt:#E8EEF8;
+  --wht:#F8F9FB;
+  --brd:rgba(28,33,48,.10);--brd2:rgba(28,33,48,.18);
+  --grn:#2E7D5E;--grn-lt:#D4EDE5;
+  --red:#A83A3A;--red-lt:#FDEAEA;
+  --org:#C45A1A;--org-lt:#F5E0D0;
+  --r:10px;--rlg:18px;
+}
+html{scroll-behavior:smooth;}
+html,body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;letter-spacing:-.5px;}
+a{text-decoration:none;color:inherit;cursor:pointer;}
+
+#topnav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:.85rem 4%;background:rgba(242,243,245,.95);backdrop-filter:blur(14px);border-bottom:.5px solid var(--brd);}
+.logo{display:flex;align-items:center;gap:9px;cursor:pointer;}
+.logo-txt{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--ink);}
+.logo-txt span{color:var(--acc);}
+.nav-links{display:flex;gap:1.8rem;list-style:none;}
+.nav-links a{font-size:.88rem;color:var(--ink2);font-weight:500;}
+.nav-links a:hover{color:var(--ink);}
+.nav-links a.active{color:var(--ink);font-weight:600;}
+.nav-r{display:flex;gap:.6rem;align-items:center;}
+.btn-sm{display:inline-block;padding:.48rem 1.1rem;border-radius:100px;font-size:.85rem;font-weight:500;cursor:pointer;border:1px solid var(--brd2);background:transparent;color:var(--ink);transition:background .15s;}
+.btn-sm:hover{background:var(--bg2);}
+.btn-sm.acc{background:var(--acc);color:white;border-color:var(--acc);}
+.btn-sm.acc:hover{background:var(--acc2);}
+@media(max-width:720px){.nav-links{display:none;}}
+
+main{padding-top:80px;padding-bottom:40px;}
+.container{max-width:760px;margin:0 auto;padding:0 4%;}
+
+.crumb{padding:24px 0 0;font-size:.82rem;color:var(--ink3);}
+.crumb a{color:var(--ink2);}
+.crumb a:hover{color:var(--acc);}
+.crumb span{margin:0 8px;color:var(--ink3);}
+
+.art-head{padding:32px 0 40px;border-bottom:1px solid var(--brd);}
+.art-meta{display:flex;gap:12px;align-items:center;margin-bottom:18px;flex-wrap:wrap;}
+.art-cat{font-size:.72rem;font-weight:700;color:var(--acc);background:var(--acc-lt);padding:4px 10px;border-radius:100px;letter-spacing:.6px;text-transform:uppercase;}
+.art-date,.art-read{font-size:.85rem;color:var(--ink3);}
+.art-read::before{content:"·";margin-right:8px;}
+.art-head h1{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800;line-height:1.15;margin-bottom:18px;}
+.art-lede{font-size:1.12rem;color:var(--ink2);line-height:1.65;}
+
+.toc{background:white;border:1px solid var(--brd);border-radius:var(--rlg);padding:24px 28px;margin:40px 0;}
+.toc-title{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:var(--ink3);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;}
+.toc ol{list-style:none;counter-reset:toc;padding-left:0;}
+.toc ol li{counter-increment:toc;padding:6px 0;font-size:.92rem;}
+.toc ol li::before{content:counter(toc) ".";color:var(--acc);font-weight:700;margin-right:10px;}
+.toc a{color:var(--ink2);transition:color .15s;}
+.toc a:hover{color:var(--acc);}
+
+.content{padding:24px 0 48px;}
+.content h2{font-size:1.7rem;font-weight:800;line-height:1.2;margin:48px 0 16px;}
+.content h2:first-child{margin-top:24px;}
+.content h3{font-family:'Inter',sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:0;margin:32px 0 12px;color:var(--ink);}
+.content p{color:var(--ink);font-size:1.02rem;line-height:1.75;margin-bottom:18px;}
+.content p strong{font-weight:700;color:var(--ink);}
+.content ul,.content ol{margin:18px 0 24px;padding-left:0;list-style:none;}
+.content ul li{position:relative;padding-left:26px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ul li::before{content:"";position:absolute;left:4px;top:.65rem;width:8px;height:8px;background:var(--acc);border-radius:50%;}
+.content ol{counter-reset:ol;}
+.content ol li{counter-increment:ol;position:relative;padding-left:36px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ol li::before{content:counter(ol);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--acc-lt);color:var(--acc);font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center;}
+.content a{color:var(--acc);font-weight:500;text-decoration:underline;text-decoration-color:rgba(58,92,168,.3);text-underline-offset:3px;}
+.content a:hover{text-decoration-color:var(--acc);}
+
+.callout{background:white;border:1px solid var(--brd);border-left:4px solid var(--acc);border-radius:var(--r);padding:18px 22px;margin:24px 0;font-size:.95rem;color:var(--ink2);}
+.callout strong{color:var(--ink);}
+.callout.warn{border-left-color:var(--org);background:var(--org-lt);color:#7a3d12;}
+.callout.warn strong{color:#5a2c0d;}
+.callout.tip{border-left-color:var(--grn);background:var(--grn-lt);color:#1f5a44;}
+.callout.tip strong{color:#143828;}
+
+.cmp-table{width:100%;background:white;border:1px solid var(--brd);border-radius:var(--rlg);overflow:hidden;margin:28px 0;font-size:.92rem;border-collapse:collapse;}
+.cmp-table th,.cmp-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--brd);}
+.cmp-table th{background:var(--bg2);font-weight:700;font-size:.82rem;letter-spacing:.4px;color:var(--ink);text-transform:uppercase;}
+.cmp-table td{color:var(--ink2);}
+.cmp-table tr:last-child td{border-bottom:none;}
+.cmp-table td:first-child{font-weight:600;color:var(--ink);}
+
+.faq{padding:32px 0;}
+.faq-item{background:white;border:1px solid var(--brd);border-radius:var(--r);padding:20px 24px;margin-bottom:12px;}
+.faq-item h3{font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin:0 0 8px;color:var(--ink);}
+.faq-item p{color:var(--ink2);font-size:.95rem;line-height:1.65;margin:0;}
+
+.cta-box{background:var(--ink);color:white;border-radius:var(--rlg);padding:40px;margin:48px 0;text-align:center;}
+.cta-box h2{font-size:1.55rem;font-weight:800;margin-bottom:10px;color:white;}
+.cta-box p{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:22px;}
+.cta-box .btn-cta{display:inline-block;background:white;color:var(--ink);padding:13px 28px;border-radius:100px;font-weight:600;font-size:.95rem;transition:transform .15s;text-decoration:none;}
+.cta-box .btn-cta:hover{transform:translateY(-1px);}
+
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;color:var(--acc);font-weight:600;margin-top:32px;}
+.back-link::before{content:"←";transition:transform .2s;}
+.back-link:hover::before{transform:translateX(-3px);}
+
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:48px 4% 28px;font-size:.88rem;}
+.footer-inner{max-width:1200px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-logo{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:white;margin-bottom:10px;}
+.footer-logo span{color:var(--acc2);}
+.footer-tagline{color:rgba(255,255,255,.55);font-size:.85rem;line-height:1.6;max-width:280px;}
+.footer-col h4{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:white;margin-bottom:12px;letter-spacing:1px;text-transform:uppercase;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.footer-col a{color:rgba(255,255,255,.6);transition:color .2s;}
+.footer-col a:hover{color:white;}
+.footer-bot{padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:rgba(255,255,255,.4);font-size:.78rem;}
+@media(max-width:720px){
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .toc{padding:18px 20px;}
+  .cmp-table{font-size:.82rem;}
+  .cmp-table th,.cmp-table td{padding:10px 12px;}
+}
+</style>
+</head>
+<!-- NAV -->
+<header id="topnav">
+  <a href="/" class="logo"><span class="logo-txt"><span>Fir</span>ovia</span></a>
+  <nav class="nav-links">
+    <a href="/#features">Fonctionnalités</a>
+    <a href="/#pour-qui">Pour qui</a>
+    <a href="/#tarifs">Tarifs</a>
+    <a href="/blog" class="active">Blog</a>
+    <a href="/#faq">FAQ</a>
+  </nav>
+  <div class="nav-r">
+    <a href="https://app.firovia.fr/auth" class="btn-sm">Connexion</a>
+    <a href="/essai-gratuit" class="btn-sm acc">Essai gratuit</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <nav class="crumb">
+      <a href="/">Accueil</a><span>›</span><a href="/blog">Blog</a><span>›</span>Vérification des RIA
+    </nav>
+
+    <header class="art-head">
+      <div class="art-meta">
+        <span class="art-cat">Terrain</span>
+        <span class="art-date">Publié le 17 décembre 2026</span>
+        <span class="art-read">7 min de lecture</span>
+      </div>
+      <h1>Vérification des RIA : textes, contrôles et anomalies</h1>
+      <p class="art-lede">
+        Un robinet d'incendie armé attend dans son coffret, parfois des années, sans servir. Le jour où il faut l'ouvrir, le tuyau doit se dérouler sans accroc, la vanne doit tourner et l'eau doit arriver avec assez de pression pour atteindre le feu. Voici ce que disent les textes, ce que le technicien contrôle sur chaque poste et les anomalies qui reviennent le plus souvent.
+      </p>
+    </header>
+
+    <nav class="toc">
+      <div class="toc-title">Sommaire</div>
+      <ol>
+        <li><a href="#principe">Le RIA en deux mots</a></li>
+        <li><a href="#reglementation">Ce que disent les textes</a></li>
+        <li><a href="#controles">Ce que le technicien vérifie, poste par poste</a></li>
+        <li><a href="#anomalies">Les anomalies les plus fréquentes</a></li>
+        <li><a href="#rapport">Le rapport et le registre</a></li>
+        <li><a href="#terrain">Sur le terrain : nos conseils</a></li>
+        <li><a href="#faq-section">Questions fréquentes</a></li>
+      </ol>
+    </nav>
+
+    <article class="content">
+
+      <h2 id="principe">Le RIA en deux mots</h2>
+
+      <p>
+        Le robinet d'incendie armé est un moyen de première intervention, comme l'extincteur, mais il ne se vide pas : il est branché en permanence sur une canalisation d'eau sous pression. Il se compose d'une <strong>vanne d'arrêt</strong>, d'un <strong>dévidoir</strong> (fixe ou pivotant, parfois dans une armoire), d'un <strong>tuyau semi-rigide</strong> qui s'utilise sans être déroulé entièrement, et d'une <strong>lance</strong> qui donne un jet plein, un jet diffusé ou l'arrêt.
+      </p>
+
+      <p>
+        On le trouve dans les entrepôts, les usines, les grands bâtiments de bureaux, les hôtels ou les établissements de soins, souvent à côté des extincteurs. Les deux se contrôlent d'ailleurs pendant la même visite, comme on l'explique dans notre article sur la <a href="/blog/verification-extincteurs-annuelle">vérification annuelle des extincteurs</a>.
+      </p>
+
+      <h2 id="reglementation">Ce que disent les textes</h2>
+
+      <h3>Dans les lieux de travail (Code du travail)</h3>
+      <ul>
+        <li>L'employeur prend les mesures nécessaires pour que tout commencement d'incendie puisse être rapidement et efficacement combattu (article <strong>R4227-28</strong>).</li>
+        <li><strong>Si nécessaire</strong>, l'établissement est équipé de robinets d'incendie armés, au même titre que les colonnes sèches, les colonnes humides ou l'extinction automatique (article <strong>R4227-30</strong>). Le RIA n'est donc pas obligatoire partout : il dépend des risques et de l'établissement.</li>
+        <li>Les dispositifs d'extinction non automatiques sont d'<strong>accès et de manipulation faciles</strong> (article <strong>R4227-31</strong>), et les installations d'extinction ont une <strong>signalisation durable</strong> (article <strong>R4227-33</strong>).</li>
+        <li>La consigne de sécurité incendie prévoit des <strong>essais et visites périodiques du matériel</strong>. Ces exercices et essais ont lieu <strong>au moins tous les six mois</strong>, et leur date et leurs observations sont notées sur un <strong>registre</strong> tenu à la disposition de l'inspection du travail (article <strong>R4227-39</strong>).</li>
+      </ul>
+
+      <h3>Dans les établissements recevant du public (règlement de sécurité, arrêté du 25 juin 1980)</h3>
+      <ul>
+        <li>La composition, les caractéristiques hydrauliques et l'installation des RIA sont <strong>conformes aux normes</strong> les concernant. Ils sont désignés par leur diamètre nominal, <strong>DN 19/6, DN 25/8 ou DN 33/12</strong>, et <strong>numérotés en une série unique</strong> (article <strong>MS 14</strong>).</li>
+        <li>Ils sont placés à l'intérieur des bâtiments, le plus près possible et à l'extérieur des locaux à protéger, en nombre suffisant pour que <strong>toute la surface</strong> des locaux puisse être atteinte. Dans les locaux à risques importants, tout point doit pouvoir être battu par <strong>au moins deux jets</strong>. Les armoires et coffrets sont <strong>signalés</strong> et <strong>sans dispositif de condamnation</strong> (article <strong>MS 15</strong>).</li>
+        <li>Ils sont alimentés, sauf impossibilité, par une canalisation d'eau sous pression desservie par le réseau public (article <strong>MS 16</strong>).</li>
+        <li>La pression minimale de fonctionnement ne doit pas être inférieure à <strong>2,5 bars au RIA le plus défavorisé</strong>, où un <strong>manomètre avec robinet à trois voies</strong> permet de la contrôler (article <strong>MS 17</strong>).</li>
+      </ul>
+
+      <h3>Et en pratique : une visite chaque année</h3>
+      <p>
+        Les textes ne disent pas, mot pour mot, « une visite par an par un professionnel ». En pratique, la maintenance des RIA suit la norme <strong>NF S 62-201</strong> et la norme de maintenance <strong>NF EN 671-3</strong> : une vérification chaque année et, tous les cinq ans, une épreuve de chaque tuyau à sa pression maximale de service. Certains assureurs demandent en plus une maintenance selon la règle <strong>APSAD R5</strong>, ou par une entreprise certifiée. Les résultats sont reportés dans le <a href="/blog/registre-apsad-loi-francaise-2026">registre de sécurité</a>.
+      </p>
+
+      <table class="cmp-table">
+        <thead>
+          <tr><th>Quand</th><th>Quoi</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Au moins tous les six mois</td><td>Essais et visites périodiques prévus par la consigne de sécurité incendie, notés sur le registre (lieux de travail, R4227-39).</td></tr>
+          <tr><td>Chaque année</td><td>Vérification de chaque poste par l'entreprise de maintenance, avec essai de mise en eau.</td></tr>
+          <tr><td>Tous les cinq ans</td><td>Épreuve de chaque tuyau à sa pression maximale de service (NF EN 671-3).</td></tr>
+          <tr><td>À chaque fois</td><td>Résultats et observations notés dans le registre.</td></tr>
+        </tbody>
+      </table>
+
+      <div class="callout warn">
+        <strong>À vérifier pour chaque site :</strong> le nombre, le diamètre et l'emplacement des RIA dépendent de l'établissement et de ses risques. Le contrat de maintenance doit dire clairement ce qui est fait à chaque visite et qui note les essais dans le registre.
+      </div>
+
+      <h2 id="controles">Ce que le technicien vérifie, poste par poste</h2>
+
+      <h3>Avant l'essai</h3>
+      <ul>
+        <li>La <strong>signalisation</strong> « RIA » est visible, et le poste porte son <strong>numéro</strong>.</li>
+        <li>L'<strong>accès est dégagé</strong> : pas de palettes, de cartons ou de mobilier devant le poste.</li>
+        <li>Le <strong>coffret ou l'armoire</strong> est en bon état, sa porte s'ouvre, et il n'est pas fermé à clé.</li>
+        <li>La <strong>vanne d'arrêt</strong> est ouverte et se manœuvre sans forcer.</li>
+        <li>Le <strong>dévidoir</strong> pivote et tourne librement, sans grippage.</li>
+        <li>Le <strong>tuyau</strong> n'a ni coupure, ni craquelure, ni pliure permanente, et sa longueur correspond au poste.</li>
+        <li>Le <strong>raccord</strong> entre le robinet et le tuyau est étanche, et les joints sont en état.</li>
+      </ul>
+
+      <h3>L'essai de mise en eau</h3>
+      <ul>
+        <li>Ouvrir la vanne et dérouler une partie du tuyau : l'eau doit arriver franchement.</li>
+        <li>Essayer la <strong>lance</strong> : jet plein, jet diffusé, puis arrêt.</li>
+        <li>Vérifier qu'il n'y a <strong>pas de fuite</strong> au raccord, au dévidoir ou sur le tuyau sous pression.</li>
+        <li>Au <strong>RIA le plus défavorisé</strong>, relever la pression au <strong>manomètre</strong> : dans un ERP, elle ne doit pas descendre sous 2,5 bars en fonctionnement.</li>
+        <li><strong>Purger</strong>, réenrouler proprement le tuyau et refermer le coffret. Sur un poste exposé au froid, vérifier la protection contre le gel.</li>
+      </ul>
+
+      <p>
+        Le technicien note le résultat de chaque poste : conforme, ou à traiter avec l'action à prévoir (réparation, remplacement du tuyau ou de la lance, dégagement de l'accès).
+      </p>
+
+      <h2 id="anomalies">Les anomalies les plus fréquentes</h2>
+
+      <ul>
+        <li><strong>Un accès encombré</strong> : stockage devant le poste, surtout dans les entrepôts.</li>
+        <li><strong>Une armoire fermée à clé</strong> ou dont la porte ne s'ouvre plus.</li>
+        <li><strong>Un tuyau craquelé ou plié</strong>, qui a vieilli dans son coffret.</li>
+        <li><strong>Une fuite</strong> au raccord ou au niveau du dévidoir.</li>
+        <li><strong>Une vanne grippée</strong>, qu'on ne peut pas ouvrir à la main.</li>
+        <li><strong>Une pression insuffisante</strong> au RIA le plus défavorisé, ou un manomètre absent ou hors service.</li>
+        <li><strong>Une lance bloquée</strong> sur un seul type de jet.</li>
+        <li><strong>Une signalisation ou une numérotation absente</strong>, souvent après des travaux.</li>
+      </ul>
+
+      <p>
+        Chaque anomalie mérite une photo, l'action recommandée et une priorité. C'est ce qui permet au client de comprendre l'urgence, et à l'entreprise de maintenance de préparer le devis.
+      </p>
+
+      <h2 id="rapport">Le rapport et le registre</h2>
+
+      <p>
+        Un bon rapport de vérification des RIA donne, <strong>poste par poste</strong> : le numéro (RIA-01, RIA-02…), l'emplacement, le diamètre et la longueur du tuyau, le type de pose (fixe, pivotant, en armoire), le résultat de l'essai, la pression relevée au poste le plus défavorisé, les opérations faites et les anomalies avec photo. En tête, une synthèse : combien de postes contrôlés, combien conformes, combien à traiter.
+      </p>
+
+      <p>
+        Le client le signe et en garde une copie. Les résultats sont reportés dans son registre, et les anomalies deviennent des points à traiter, suivis jusqu'à leur levée.
+      </p>
+
+      <h2 id="terrain">Sur le terrain : nos conseils</h2>
+
+      <ul>
+        <li><strong>Prévoyez l'eau</strong> : un seau ou un point d'évacuation pour l'essai, et prévenez l'exploitant avant d'ouvrir les vannes.</li>
+        <li><strong>Repérez le RIA le plus défavorisé</strong> une fois pour toutes (le plus haut ou le plus loin de l'arrivée d'eau) et notez-le sur sa fiche : c'est là que se mesure la pression à chaque visite.</li>
+        <li><strong>Suivez la numérotation du site</strong> dans le même ordre à chaque passage : on ne saute aucun poste et le rapport se lit dans l'ordre.</li>
+        <li><strong>Photographiez l'accès</strong> quand il est encombré : la photo vaut mieux qu'une longue observation pour convaincre l'exploitant.</li>
+        <li><strong>Emportez des joints et une lance de rechange</strong> des modèles présents, pour lever les petites anomalies sans repasser.</li>
+      </ul>
+
+      <div class="callout tip">
+        <strong>💡 Le cas Firovia :</strong> dans Firovia, chaque RIA a sa fiche (diamètre, longueur du tuyau, type de pose, marque, année), son repère et sa zone. Le technicien coche sur son téléphone la liste de contrôle du poste, qui s'appuie sur la règle APSAD R5, note l'essai de mise en eau et prend une photo, même sans réseau. RIA et extincteurs se contrôlent dans la même visite, et le rapport part signé à la fin. <a href="/logiciel-verification-ria">Voir le logiciel pour les RIA</a>.
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-box">
+        <h2>Vos vérifications de RIA, notées sur place</h2>
+        <p>Liste de contrôle sur le téléphone, photos, rapport et registre envoyés au client à la fin de la visite. 49 € HT par technicien et par mois, 14 jours d'essai gratuit.</p>
+        <a href="/essai-gratuit" class="btn-cta">Démarrer l'essai gratuit →</a>
+      </div>
+
+      <h2 id="faq-section">Questions fréquentes</h2>
+
+      <div class="faq">
+        <div class="faq-item">
+          <h3>À quelle fréquence faut-il vérifier les RIA ?</h3>
+          <p>Le Code du travail demande que la consigne de sécurité incendie prévoie des essais et visites périodiques du matériel, au moins tous les six mois pour les exercices et essais (article R4227-39). En pratique, une entreprise de maintenance vérifie les RIA chaque année, selon les normes NF S 62-201 et NF EN 671-3, et fait éprouver chaque tuyau à sa pression maximale de service tous les cinq ans.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Quelle pression minimale pour un RIA ?</h3>
+          <p>Dans les établissements recevant du public, la pression minimale de fonctionnement ne doit pas être inférieure à 2,5 bars au robinet d'incendie armé le plus défavorisé. Un manomètre avec robinet à trois voies est installé près de ce RIA pour la contrôler (article MS 17).</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Que veulent dire DN 19/6, DN 25/8 et DN 33/12 ?</h3>
+          <p>C'est la désignation des RIA prévue par l'article MS 14 : le diamètre nominal du tuyau (19, 25 ou 33 mm) puis, après la barre, le diamètre de l'ajutage équivalent de la lance, en millimètres.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Faut-il numéroter les RIA ?</h3>
+          <p>Oui dans les établissements recevant du public : les robinets d'incendie armés doivent être numérotés en une série unique (article MS 14). Ce numéro sert aussi de repère dans le rapport et le registre.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Une armoire de RIA peut-elle être fermée à clé ?</h3>
+          <p>Non dans les établissements recevant du public : si les RIA sont placés dans des armoires ou des coffrets, ceux-ci doivent être signalés et ne pas comporter de dispositif de condamnation (article MS 15).</p>
+        </div>
+
+      </div>
+
+      <a href="/blog" class="back-link">Retour au blog</a>
+
+    </article>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><span>Fir</span>ovia</div>
+        <p class="footer-tagline">Le logiciel de gestion pour les PME de maintenance en sécurité incendie. Conçu en France, données hébergées en France.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="/#features">Fonctionnalités</a></li>
+          <li><a href="/#tarifs">Tarifs</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/essai-gratuit">Essai gratuit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/securite">Sécurité &amp; RGPD</a></li>
+          <li><a href="mailto:contact@firovia.fr">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="/mentions-legales">Mentions légales</a></li>
+          <li><a href="/cgu">CGU</a></li>
+          <li><a href="/cgv">CGV</a></li>
+          <li><a href="/confidentialite">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <div>© 2026 Firovia · SIREN 106 429 749 · Logiciel de gestion maintenance sécurité incendie</div>
+      <div>Conçu en France · Données hébergées en France</div>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/origine.js" defer></script>
+<script src="/js/mesure.js" defer></script>
+<script src="/js/aide.js" defer></script>
+</body>
+</html>

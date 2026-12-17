@@ -90,7 +90,7 @@ FAMILIES = [
         "mock": {"rep": "RIA-02", "fam": "RIA", "zone": "Bâtiment B", "loc": "Couloir RDC, près de l'escalier", "meta": "DN 25 · 30 m · Pivotant"},
         "faq_specific": ("Peut-on contrôler les RIA et les extincteurs dans la même visite ?", "Oui. Une visite peut couvrir plusieurs types d'équipements. Chaque appareil a sa propre liste de contrôle, et le rapport les regroupe par type."),
         "apsad": "R5",
-        "blog": None,
+        "blog": ("/blog/verification-ria-robinet-incendie-arme", "ce que contrôle la vérification des RIA"),
     },
     {
         "slug": "logiciel-maintenance-baes",
