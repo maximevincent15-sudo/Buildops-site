@@ -215,7 +215,7 @@ def faq_items(f):
         q1,
         f["faq_specific"],
         (f"Comment reprendre la liste des {f['nouns']} de mes clients ?",
-         "Avec l'import Excel en libre-service, ou dans « Parc du site » : vous collez le tableau copié dans un ancien rapport (Word, PDF ou Excel) et les colonnes sont reconnues. L'import de vos fichiers fait partie de la mise en route à distance, qui est comprise. Une reprise complexe (ancien logiciel, gros volumes, papier) se fait sur devis."),
+         "Avec l'import Excel en libre-service, ou dans « Parc du site » : vous collez le tableau copié dans un ancien rapport (Word, PDF ou Excel) et les colonnes sont reconnues. La reprise de vos données fait partie de la mise en route à distance, qui est comprise, quel que soit le format : Excel, export d'un ancien logiciel, PDF ou papier."),
         (f"Faut-il réétiqueter les {f['nouns']} ?",
          "Non. Firovia lit les étiquettes déjà posées, en QR code ou en code-barres, y compris celles d'un ancien prestataire : au premier passage, le technicien les scanne et les associe aux appareils. Sans étiquette, il retrouve chaque appareil par son repère ou son emplacement."),
         ("Faut-il installer une application ?",

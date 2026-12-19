@@ -40,7 +40,7 @@
     },
     {
       q: "J'ai déjà un logiciel, comment faire ?",
-      a: "Exportez vos données en Excel ou CSV : l'outil d'import de Firovia vous guide étape par étape. Si le fichier est lisible, son import fait partie de la mise en route à distance, comprise. Un export à retravailler se fait sur devis, après l'avoir vu.",
+      a: "Exportez vos données en Excel ou CSV : l'outil d'import de Firovia vous guide étape par étape. Son import fait partie de la mise en route à distance, comprise, même si l'export est à retravailler : on s'en charge.",
       k: 'logiciel changer migration reprise export import'
     },
     {
