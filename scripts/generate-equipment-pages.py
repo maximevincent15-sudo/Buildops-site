@@ -172,7 +172,7 @@ FAMILIES = [
         "mock": {"rep": "PCF-03", "fam": "Portes coupe-feu", "zone": "Sous-sol", "loc": "Accès parking", "meta": "EI 60 · Battante · 2 vantaux"},
         "faq_specific": ("Le degré coupe-feu de chaque porte est-il noté ?", "Oui. La fiche de chaque porte garde son degré coupe-feu (EI 30, EI 60…), son type d'ouverture, son nombre de vantaux et son type de fermeture. Le technicien les retrouve à chaque visite."),
         "apsad": None,
-        "blog": None,
+        "blog": ("/blog/verification-portes-coupe-feu", "ce que contrôle la vérification des portes coupe-feu"),
     },
     {
         "slug": "logiciel-colonnes-seches",

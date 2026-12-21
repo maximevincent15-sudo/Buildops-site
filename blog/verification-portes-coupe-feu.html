@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<title>Vérification des portes coupe-feu : textes, contrôles et anomalies — Firovia</title>
+<meta name="description" content="Ce que disent les textes sur les portes coupe-feu (ERP, lieux de travail, habitation), ce que le technicien vérifie sur chaque porte, les classements EI 30 et EI 60, et les anomalies fréquentes."/>
+<meta name="keywords" content="vérification porte coupe-feu, contrôle porte coupe-feu, maintenance porte coupe-feu, porte coupe-feu ERP, CO 47, EI 30, EI 60, ferme-porte, ventouse, logiciel maintenance incendie"/>
+<meta name="author" content="Firovia"/>
+<link rel="canonical" href="https://firovia.fr/blog/verification-portes-coupe-feu"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Firovia"/>
+<meta property="og:url" content="https://firovia.fr/blog/verification-portes-coupe-feu"/>
+<meta property="og:title" content="Vérification des portes coupe-feu : ce que disent les textes et ce que contrôle le technicien"/>
+<meta property="og:description" content="Les textes, les points de contrôle porte par porte et les anomalies à repérer, de la cale au ferme-porte déréglé."/>
+<meta property="og:image" content="https://firovia.fr/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="article:published_time" content="2026-12-21"/>
+<meta property="article:author" content="Firovia"/>
+<meta property="article:section" content="Terrain"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Vérification des portes coupe-feu : ce que disent les textes et ce que contrôle le technicien"/>
+<meta name="twitter:description" content="Les textes, les points de contrôle porte par porte et les anomalies à repérer, de la cale au ferme-porte déréglé."/>
+<meta name="twitter:image" content="https://firovia.fr/og-image.jpg"/>
+
+<!-- Schema.org Article + FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vérification des portes coupe-feu : ce que disent les textes et ce que contrôle le technicien",
+  "description": "Ce que disent les textes sur les portes coupe-feu (ERP, lieux de travail, habitation), ce que le technicien vérifie sur chaque porte, les classements EI 30 et EI 60, et les anomalies fréquentes.",
+  "image": "https://firovia.fr/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "url": "https://firovia.fr/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://firovia.fr/og-image.png"
+    }
+  },
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://firovia.fr/blog/verification-portes-coupe-feu"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "À quelle fréquence faut-il vérifier une porte coupe-feu ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans un ERP de la 1re à la 4e catégorie, au moins une fois par an (article MS 73), avec le système de sécurité incendie qui commande les portes à fermeture automatique. Dans un ERP de 5e catégorie, tous les trois ans au plus depuis le 1er juillet 2026 (article PE 4), même si beaucoup d'exploitants gardent une visite annuelle. Dans les lieux de travail, le Code du travail demande une périodicité appropriée : en pratique, une fois par an."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Qui peut vérifier une porte coupe-feu ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les textes cités ici n'exigent pas d'agrément pour vérifier la porte elle-même : on fait appel à un technicien qui connaît ces matériels, entreprise de maintenance ou installateur. Quand les portes sont commandées par un SSI de catégorie A ou B, ce SSI est en plus vérifié tous les trois ans par une personne ou un organisme agréé."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "A-t-on le droit de caler une porte coupe-feu ouverte ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Une porte calée ne peut plus retenir le feu ni la fumée. Si elle doit rester ouverte pour le passage, il faut un dispositif de fermeture automatique, comme une ventouse asservie à la détection : dans les ERP, c'est ce que prévoit l'article CO 47."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que veut dire EI 30 sur une porte ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est son classement selon la norme NF EN 13501-2 : E pour l'étanchéité aux flammes et aux gaz chauds, I pour l'isolation thermique, et 30 pour la durée en minutes. Une porte EI 60 tient une heure. Une porte classée seulement E, par exemple E 30, est dite pare-flammes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on percer ou modifier une porte coupe-feu ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le classement vaut pour la porte telle qu'elle a été testée et décrite dans son procès-verbal de classement. Un trou, un oculus ajouté ou une serrure non prévue peuvent le remettre en cause. Avant toute modification, reportez-vous à la notice du fabricant ou au procès-verbal."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link href="/fonts/fonts.css" rel="stylesheet"/>
+
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#F2F3F5;--bg2:#E6E8EC;--bg3:#D8DCE4;
+  --ink:#1C2130;--ink2:#5A6070;--ink3:#9AA0AE;
+  --acc:#3A5CA8;--acc2:#5578C8;--acc-lt:#E8EEF8;
+  --wht:#F8F9FB;
+  --brd:rgba(28,33,48,.10);--brd2:rgba(28,33,48,.18);
+  --grn:#2E7D5E;--grn-lt:#D4EDE5;
+  --red:#A83A3A;--red-lt:#FDEAEA;
+  --org:#C45A1A;--org-lt:#F5E0D0;
+  --r:10px;--rlg:18px;
+}
+html{scroll-behavior:smooth;}
+html,body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;letter-spacing:-.5px;}
+a{text-decoration:none;color:inherit;cursor:pointer;}
+
+#topnav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:.85rem 4%;background:rgba(242,243,245,.95);backdrop-filter:blur(14px);border-bottom:.5px solid var(--brd);}
+.logo{display:flex;align-items:center;gap:9px;cursor:pointer;}
+.logo-txt{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--ink);}
+.logo-txt span{color:var(--acc);}
+.nav-links{display:flex;gap:1.8rem;list-style:none;}
+.nav-links a{font-size:.88rem;color:var(--ink2);font-weight:500;}
+.nav-links a:hover{color:var(--ink);}
+.nav-links a.active{color:var(--ink);font-weight:600;}
+.nav-r{display:flex;gap:.6rem;align-items:center;}
+.btn-sm{display:inline-block;padding:.48rem 1.1rem;border-radius:100px;font-size:.85rem;font-weight:500;cursor:pointer;border:1px solid var(--brd2);background:transparent;color:var(--ink);transition:background .15s;}
+.btn-sm:hover{background:var(--bg2);}
+.btn-sm.acc{background:var(--acc);color:white;border-color:var(--acc);}
+.btn-sm.acc:hover{background:var(--acc2);}
+@media(max-width:720px){.nav-links{display:none;}}
+
+main{padding-top:80px;padding-bottom:40px;}
+.container{max-width:760px;margin:0 auto;padding:0 4%;}
+
+.crumb{padding:24px 0 0;font-size:.82rem;color:var(--ink3);}
+.crumb a{color:var(--ink2);}
+.crumb a:hover{color:var(--acc);}
+.crumb span{margin:0 8px;color:var(--ink3);}
+
+.art-head{padding:32px 0 40px;border-bottom:1px solid var(--brd);}
+.art-meta{display:flex;gap:12px;align-items:center;margin-bottom:18px;flex-wrap:wrap;}
+.art-cat{font-size:.72rem;font-weight:700;color:var(--acc);background:var(--acc-lt);padding:4px 10px;border-radius:100px;letter-spacing:.6px;text-transform:uppercase;}
+.art-date,.art-read{font-size:.85rem;color:var(--ink3);}
+.art-read::before{content:"·";margin-right:8px;}
+.art-head h1{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800;line-height:1.15;margin-bottom:18px;}
+.art-lede{font-size:1.12rem;color:var(--ink2);line-height:1.65;}
+
+.toc{background:white;border:1px solid var(--brd);border-radius:var(--rlg);padding:24px 28px;margin:40px 0;}
+.toc-title{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:var(--ink3);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;}
+.toc ol{list-style:none;counter-reset:toc;padding-left:0;}
+.toc ol li{counter-increment:toc;padding:6px 0;font-size:.92rem;}
+.toc ol li::before{content:counter(toc) ".";color:var(--acc);font-weight:700;margin-right:10px;}
+.toc a{color:var(--ink2);transition:color .15s;}
+.toc a:hover{color:var(--acc);}
+
+.content{padding:24px 0 48px;}
+.content h2{font-size:1.7rem;font-weight:800;line-height:1.2;margin:48px 0 16px;}
+.content h2:first-child{margin-top:24px;}
+.content h3{font-family:'Inter',sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:0;margin:32px 0 12px;color:var(--ink);}
+.content p{color:var(--ink);font-size:1.02rem;line-height:1.75;margin-bottom:18px;}
+.content p strong{font-weight:700;color:var(--ink);}
+.content ul,.content ol{margin:18px 0 24px;padding-left:0;list-style:none;}
+.content ul li{position:relative;padding-left:26px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ul li::before{content:"";position:absolute;left:4px;top:.65rem;width:8px;height:8px;background:var(--acc);border-radius:50%;}
+.content ol{counter-reset:ol;}
+.content ol li{counter-increment:ol;position:relative;padding-left:36px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ol li::before{content:counter(ol);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--acc-lt);color:var(--acc);font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center;}
+.content a{color:var(--acc);font-weight:500;text-decoration:underline;text-decoration-color:rgba(58,92,168,.3);text-underline-offset:3px;}
+.content a:hover{text-decoration-color:var(--acc);}
+
+.callout{background:white;border:1px solid var(--brd);border-left:4px solid var(--acc);border-radius:var(--r);padding:18px 22px;margin:24px 0;font-size:.95rem;color:var(--ink2);}
+.callout strong{color:var(--ink);}
+.callout.warn{border-left-color:var(--org);background:var(--org-lt);color:#7a3d12;}
+.callout.warn strong{color:#5a2c0d;}
+.callout.tip{border-left-color:var(--grn);background:var(--grn-lt);color:#1f5a44;}
+.callout.tip strong{color:#143828;}
+
+.cmp-table{width:100%;background:white;border:1px solid var(--brd);border-radius:var(--rlg);overflow:hidden;margin:28px 0;font-size:.92rem;border-collapse:collapse;}
+.cmp-table th,.cmp-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--brd);}
+.cmp-table th{background:var(--bg2);font-weight:700;font-size:.82rem;letter-spacing:.4px;color:var(--ink);text-transform:uppercase;}
+.cmp-table td{color:var(--ink2);}
+.cmp-table tr:last-child td{border-bottom:none;}
+.cmp-table td:first-child{font-weight:600;color:var(--ink);}
+
+.faq{padding:32px 0;}
+.faq-item{background:white;border:1px solid var(--brd);border-radius:var(--r);padding:20px 24px;margin-bottom:12px;}
+.faq-item h3{font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin:0 0 8px;color:var(--ink);}
+.faq-item p{color:var(--ink2);font-size:.95rem;line-height:1.65;margin:0;}
+
+.cta-box{background:var(--ink);color:white;border-radius:var(--rlg);padding:40px;margin:48px 0;text-align:center;}
+.cta-box h2{font-size:1.55rem;font-weight:800;margin-bottom:10px;color:white;}
+.cta-box p{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:22px;}
+.cta-box .btn-cta{display:inline-block;background:white;color:var(--ink);padding:13px 28px;border-radius:100px;font-weight:600;font-size:.95rem;transition:transform .15s;text-decoration:none;}
+.cta-box .btn-cta:hover{transform:translateY(-1px);}
+
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;color:var(--acc);font-weight:600;margin-top:32px;}
+.back-link::before{content:"←";transition:transform .2s;}
+.back-link:hover::before{transform:translateX(-3px);}
+
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:48px 4% 28px;font-size:.88rem;}
+.footer-inner{max-width:1200px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-logo{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:white;margin-bottom:10px;}
+.footer-logo span{color:var(--acc2);}
+.footer-tagline{color:rgba(255,255,255,.55);font-size:.85rem;line-height:1.6;max-width:280px;}
+.footer-col h4{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:white;margin-bottom:12px;letter-spacing:1px;text-transform:uppercase;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.footer-col a{color:rgba(255,255,255,.6);transition:color .2s;}
+.footer-col a:hover{color:white;}
+.footer-bot{padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:rgba(255,255,255,.4);font-size:.78rem;}
+@media(max-width:720px){
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .toc{padding:18px 20px;}
+  .cmp-table{font-size:.82rem;}
+  .cmp-table th,.cmp-table td{padding:10px 12px;}
+}
+</style>
+</head>
+<!-- NAV -->
+<header id="topnav">
+  <a href="/" class="logo"><span class="logo-txt"><span>Fir</span>ovia</span></a>
+  <nav class="nav-links">
+    <a href="/#features">Fonctionnalités</a>
+    <a href="/#pour-qui">Pour qui</a>
+    <a href="/#tarifs">Tarifs</a>
+    <a href="/blog" class="active">Blog</a>
+    <a href="/#faq">FAQ</a>
+  </nav>
+  <div class="nav-r">
+    <a href="https://app.firovia.fr/auth" class="btn-sm">Connexion</a>
+    <a href="/essai-gratuit" class="btn-sm acc">Essai gratuit</a>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <nav class="crumb">
+      <a href="/">Accueil</a><span>›</span><a href="/blog">Blog</a><span>›</span>Vérification des portes coupe-feu
+    </nav>
+
+    <header class="art-head">
+      <div class="art-meta">
+        <span class="art-cat">Terrain</span>
+        <span class="art-date">Publié le 21 décembre 2026</span>
+        <span class="art-read">8 min de lecture</span>
+      </div>
+      <h1>Vérification des portes coupe-feu : ce que disent les textes et ce que contrôle le technicien</h1>
+      <p class="art-lede">
+        Une porte coupe-feu passe souvent sa vie calée ouverte, par une cale en bois, un carton ou un extincteur. Le jour d'un incendie, c'est pourtant elle qui retient le feu et la fumée d'un côté pendant une demi-heure, une heure ou plus, le temps d'évacuer. À condition qu'elle se ferme entièrement, toute seule. Voici ce que disent les textes, ce que le technicien vérifie sur chaque porte et les anomalies qu'il trouve le plus souvent.
+      </p>
+    </header>
+
+    <nav class="toc">
+      <div class="toc-title">Sommaire</div>
+      <ol>
+        <li><a href="#principe">La porte coupe-feu en deux mots</a></li>
+        <li><a href="#reglementation">Ce que disent les textes</a></li>
+        <li><a href="#controles">Ce que le technicien vérifie, porte par porte</a></li>
+        <li><a href="#anomalies">Les anomalies les plus fréquentes</a></li>
+        <li><a href="#rapport">Le rapport et le registre</a></li>
+        <li><a href="#terrain">Sur le terrain : nos conseils</a></li>
+        <li><a href="#faq-section">Questions fréquentes</a></li>
+      </ol>
+    </nav>
+
+    <article class="content">
+
+      <h2 id="principe">La porte coupe-feu en deux mots</h2>
+
+      <p>
+        Une porte coupe-feu sert à <strong>compartimenter</strong> un bâtiment : elle garde le feu et la fumée dans une zone, protège les escaliers et les couloirs d'évacuation, et isole les locaux à risques comme une chaufferie ou un local poubelles.
+      </p>
+
+      <p>
+        Sa résistance au feu se lit dans son <strong>classement</strong>, selon la norme NF EN 13501-2 :
+      </p>
+
+      <ul>
+        <li><strong>E</strong> : étanchéité aux flammes et aux gaz chauds. Une porte seulement « E » est dite <strong>pare-flammes</strong>.</li>
+        <li><strong>I</strong> : isolation thermique. La face non exposée ne chauffe pas au point d'enflammer ce qui est derrière. Une porte « EI » est <strong>coupe-feu</strong>.</li>
+        <li><strong>Le chiffre</strong> : la durée en minutes. <strong>EI 30</strong> tient une demi-heure, <strong>EI 60</strong> une heure, <strong>EI 120</strong> deux heures.</li>
+      </ul>
+
+      <p>
+        On voit parfois des lettres en plus, comme <strong>C</strong> pour la fermeture automatique ou <strong>S</strong> pour l'étanchéité aux fumées. Sur les plans et les anciennes plaques, on trouve encore les appellations « coupe-feu 1/2 h » ou « pare-flammes 1 h ».
+      </p>
+
+      <p>
+        Ce classement vaut pour le <strong>bloc-porte complet</strong> (vantail, huisserie, quincaillerie, joints), tel qu'il a été testé et décrit dans son procès-verbal de classement. Il existe deux façons de l'exploiter :
+      </p>
+
+      <ul>
+        <li><strong>La porte normalement fermée</strong>, équipée d'un ferme-porte : on l'ouvre pour passer, elle se referme seule.</li>
+        <li><strong>La porte maintenue ouverte</strong> pour le passage, retenue par une ventouse électromagnétique, qui se ferme automatiquement sur ordre de la détection ou du système de sécurité incendie (SSI). C'est un dispositif actionné de sécurité.</li>
+      </ul>
+
+      <h2 id="reglementation">Ce que disent les textes</h2>
+
+      <p>
+        Les obligations dépendent du type de bâtiment. Les grandes lignes :
+      </p>
+
+      <h3>Établissements recevant du public (1<sup>re</sup> à 4<sup>e</sup> catégorie)</h3>
+
+      <ul>
+        <li><strong>Article CO 47</strong> du règlement de sécurité (arrêté du 25 juin 1980) : une porte résistant au feu maintenue ouverte pour l'exploitation doit être conforme à la norme des portes à fermeture automatique. Elle porte une plaque « Porte coupe-feu. Ne mettez pas d'obstacle à la fermeture ». Sa fermeture se fait dans les conditions de l'article MS 60, et elle doit être asservie à une détection automatique dans certains cas, par exemple pour les locaux à sommeil au-dessus du premier étage.</li>
+        <li><strong>Article MS 73</strong> : en cours d'exploitation, les appareils et installations fixes doivent être vérifiés <strong>au moins une fois par an</strong>. L'article ne cite pas les portes, mais en pratique les portes à fermeture automatique sont vérifiées chaque année, avec le SSI qui les commande. Pour les SSI, la vérification suit la norme en vigueur, la NF S 61-933.</li>
+        <li><strong>SSI de catégorie A ou B</strong> : toujours selon l'article MS 73, ils sont en plus vérifiés <strong>tous les trois ans</strong> par une personne ou un organisme agréé.</li>
+      </ul>
+
+      <h3>ERP de 5<sup>e</sup> catégorie</h3>
+
+      <p>
+        Depuis le <strong>1<sup>er</sup> juillet 2026</strong> (arrêté du 1<sup>er</sup> décembre 2025), l'article PE 4 demande à l'exploitant de faire entretenir et vérifier ses installations <strong>tous les trois ans au plus</strong> par des techniciens compétents. La liste cite les « moyens de secours » sans nommer les portes. Beaucoup d'exploitants gardent une visite annuelle : dans tous les cas, incluez les portes coupe-feu dans la visite.
+      </p>
+
+      <h3>Lieux de travail</h3>
+
+      <p>
+        L'<strong>article R4224-17 du Code du travail</strong> demande que les installations et dispositifs de sécurité soient entretenus et vérifiés suivant une périodicité appropriée. Le texte ne fixe pas de rythme. Dans la pratique, la vérification est annuelle, souvent faite en même temps que celle des extincteurs ou du désenfumage.
+      </p>
+
+      <h3>Immeubles d'habitation</h3>
+
+      <p>
+        L'<strong>article 101 de l'arrêté du 31 janvier 1986</strong> demande au propriétaire de s'assurer du bon fonctionnement des portes coupe-feu et des ferme-portes, et de justifier l'entretien des installations de sécurité par un registre de sécurité.
+      </p>
+
+      <div class="callout warn">
+        <strong>À vérifier pour chaque site :</strong> les obligations exactes dépendent du type et de la catégorie de l'établissement, de son activité et parfois des exigences de son assureur. En cas de doute, reportez-vous aux textes applicables, à la notice du fabricant et au cahier des charges de votre client.
+      </div>
+
+      <h2 id="controles">Ce que le technicien vérifie, porte par porte</h2>
+
+      <h3>Avant l'essai</h3>
+
+      <ul>
+        <li><strong>L'identification</strong> : la porte est bien celle du plan, sa plaque d'identification (souvent sur le chant) est lisible et son classement est noté.</li>
+        <li><strong>La signalisation</strong> : présente et lisible, en particulier la plaque des portes à fermeture automatique.</li>
+        <li><strong>L'état du vantail et de l'huisserie</strong> : pas de déformation, de trou ni de fissure, une fixation solide et un jeu régulier autour du vantail.</li>
+        <li><strong>Les joints intumescents</strong> : en place, ni arrachés ni recouverts de peinture. Ce sont eux qui gonflent avec la chaleur et ferment le jeu.</li>
+        <li><strong>Les passages de câbles et de gaines</strong> autour de la porte : rebouchés avec un calfeutrement adapté.</li>
+        <li><strong>Aucun obstacle</strong> : pas de cale, pas de stockage dans la course de fermeture.</li>
+      </ul>
+
+      <h3>L'essai de fermeture</h3>
+
+      <ul>
+        <li>Ouvrir la porte en grand puis la lâcher : elle doit <strong>se refermer seule et entièrement</strong>, et le pêne doit s'enclencher.</li>
+        <li>Régler le <strong>ferme-porte</strong> si besoin : une porte qui s'arrête avant la fermeture ne protège pas, une porte qui claque finit par s'abîmer.</li>
+        <li>Sur une porte à <strong>deux vantaux</strong>, vérifier le sélecteur de fermeture : les vantaux doivent se fermer dans le bon ordre, sinon la porte reste entrouverte.</li>
+        <li>Vérifier que la porte <strong>s'ouvre en poussant</strong> dans le sens de l'évacuation, sans clé.</li>
+      </ul>
+
+      <h3>Pour les portes à fermeture automatique</h3>
+
+      <ul>
+        <li>Déclencher la fermeture depuis la commande prévue (SSI, détection ou bouton) : la <strong>ventouse libère la porte</strong> et la porte se ferme entièrement.</li>
+        <li>Remettre l'installation en état de veille après l'essai, en lien avec l'exploitant et la vérification du SSI.</li>
+        <li>Pour une porte coulissante ou un rideau, suivre la notice du fabricant (déclencheur, contrepoids, vitesse de fermeture).</li>
+      </ul>
+
+      <p>
+        Enfin, le technicien appose l'<strong>étiquette de contrôle</strong> (date, intervenant) et note le résultat de chaque porte.
+      </p>
+
+      <h2 id="anomalies">Les anomalies les plus fréquentes</h2>
+
+      <ul>
+        <li><strong>La porte calée ouverte</strong> : cale en bois, extincteur, poubelle. C'est de loin la plus courante, et elle revient d'une visite à l'autre.</li>
+        <li><strong>Un ferme-porte déréglé ou hors service</strong> : la porte s'arrête à quelques centimètres de la fermeture, ou claque.</li>
+        <li><strong>Un pêne qui ne s'enclenche pas</strong>, avec une gâche décalée.</li>
+        <li><strong>Un sélecteur de fermeture défaillant</strong> sur une porte à deux vantaux.</li>
+        <li><strong>Une ventouse qui ne libère pas la porte</strong>, ou débranchée, ou remplacée par un crochet.</li>
+        <li><strong>Des joints intumescents arrachés ou peints.</strong></li>
+        <li><strong>Une porte modifiée</strong> : un trou pour un câble, un oculus ajouté, une serrure changée, un vantail raboté. Ces modifications peuvent remettre en cause le classement : signalez-les et renvoyez au fabricant ou au procès-verbal.</li>
+        <li><strong>Une signalisation absente ou illisible.</strong></li>
+      </ul>
+
+      <p>
+        Chaque anomalie mérite une photo, l'action recommandée et une priorité : c'est ce qui permet au client de comprendre l'urgence, et à vous de préparer le devis.
+      </p>
+
+      <h2 id="rapport">Le rapport et le registre</h2>
+
+      <p>
+        Un bon rapport de vérification des portes coupe-feu se lit en deux minutes. Il donne, <strong>porte par porte</strong> : le repère (PCF-01, PCF-02…), l'emplacement, le classement (EI 30, EI 60…), le type d'ouverture et le nombre de vantaux, le résultat, les opérations faites (réglage, réparation) et les anomalies avec photo. En tête, une synthèse : combien de portes contrôlées, combien conformes, combien à traiter.
+      </p>
+
+      <p>
+        Le client le signe et en garde une copie, et la vérification est reportée dans son registre de sécurité. Les anomalies deviennent des points à traiter, suivis jusqu'à leur levée. Pour voir à quoi ressemble un rapport complet, <a href="/exemple-rapport-verification-incendie">consultez notre exemple de rapport de vérification incendie</a>.
+      </p>
+
+      <h2 id="terrain">Sur le terrain : nos conseils</h2>
+
+      <ul>
+        <li><strong>Faites l'inventaire à la première visite</strong> : les plans sont rarement à jour. Un repère, une zone, un emplacement et une photo par porte font gagner du temps à chaque passage.</li>
+        <li><strong>Notez le classement de chaque porte</strong>, lu sur sa plaque : vous en aurez besoin le jour où il faudra la remplacer.</li>
+        <li><strong>Pour une cale</strong>, retirez-la, prenez une photo et écrivez-le dans le rapport. C'est au client de donner la consigne à son personnel : s'il a besoin de garder la porte ouverte, une ventouse asservie est la bonne solution.</li>
+        <li><strong>Réparez avec les pièces prévues</strong> par le fabricant (ferme-porte, joints, sélecteur), pour ne pas toucher au classement.</li>
+        <li><strong>Calez la visite des portes automatiques</strong> sur celle du SSI : l'essai de fermeture se fait en même temps.</li>
+      </ul>
+
+      <div class="callout tip">
+        <strong>💡 Le cas Firovia :</strong> dans Firovia, chaque porte a sa fiche : degré coupe-feu (EI 30, EI 60, EI 90, EI 120, E 30), type d'ouverture, nombre de vantaux et type de fermeture, avec son repère et une photo de repérage. Le technicien coche la liste de contrôle sur son téléphone, même sans réseau, note « Ferme-porte à régler » ou « Cale retirée, client informé » en un geste, et le rapport part signé à la fin de la visite. <a href="/logiciel-portes-coupe-feu">Voir le logiciel pour les portes coupe-feu</a>.
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-box">
+        <h2>Vos contrôles de portes coupe-feu, notés sur place</h2>
+        <p>Liste de contrôle sur le téléphone, photos, rapport et registre envoyés au client à la fin de la visite. 49 € HT par technicien et par mois, 14 jours d'essai gratuit.</p>
+        <a href="/essai-gratuit" class="btn-cta">Démarrer l'essai gratuit →</a>
+      </div>
+
+      <h2 id="faq-section">Questions fréquentes</h2>
+
+      <div class="faq">
+        <div class="faq-item">
+          <h3>À quelle fréquence faut-il vérifier une porte coupe-feu&nbsp;?</h3>
+          <p>Dans un ERP de la 1re à la 4e catégorie, au moins une fois par an (article MS 73), avec le système de sécurité incendie qui commande les portes à fermeture automatique. Dans un ERP de 5e catégorie, tous les trois ans au plus depuis le 1er juillet 2026 (article PE 4), même si beaucoup d'exploitants gardent une visite annuelle. Dans les lieux de travail, le Code du travail demande une périodicité appropriée : en pratique, une fois par an.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Qui peut vérifier une porte coupe-feu&nbsp;?</h3>
+          <p>Les textes cités ici n'exigent pas d'agrément pour vérifier la porte elle-même : on fait appel à un technicien qui connaît ces matériels, entreprise de maintenance ou installateur. Quand les portes sont commandées par un SSI de catégorie A ou B, ce SSI est en plus vérifié tous les trois ans par une personne ou un organisme agréé.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>A-t-on le droit de caler une porte coupe-feu ouverte&nbsp;?</h3>
+          <p>Non. Une porte calée ne peut plus retenir le feu ni la fumée. Si elle doit rester ouverte pour le passage, il faut un dispositif de fermeture automatique, comme une ventouse asservie à la détection : dans les ERP, c'est ce que prévoit l'article CO 47.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Que veut dire EI 30 sur une porte&nbsp;?</h3>
+          <p>C'est son classement selon la norme NF EN 13501-2 : E pour l'étanchéité aux flammes et aux gaz chauds, I pour l'isolation thermique, et 30 pour la durée en minutes. Une porte EI 60 tient une heure. Une porte classée seulement E, par exemple E 30, est dite pare-flammes.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Peut-on percer ou modifier une porte coupe-feu&nbsp;?</h3>
+          <p>Le classement vaut pour la porte telle qu'elle a été testée et décrite dans son procès-verbal de classement. Un trou, un oculus ajouté ou une serrure non prévue peuvent le remettre en cause. Avant toute modification, reportez-vous à la notice du fabricant ou au procès-verbal.</p>
+        </div>
+
+      </div>
+
+      <a href="/blog" class="back-link">Retour au blog</a>
+
+    </article>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><span>Fir</span>ovia</div>
+        <p class="footer-tagline">Le logiciel de gestion pour les PME de maintenance en sécurité incendie. Conçu en France, données hébergées en France.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="/#features">Fonctionnalités</a></li>
+          <li><a href="/#tarifs">Tarifs</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/essai-gratuit">Essai gratuit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/securite">Sécurité &amp; RGPD</a></li>
+          <li><a href="mailto:contact@firovia.fr">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="/mentions-legales">Mentions légales</a></li>
+          <li><a href="/cgu">CGU</a></li>
+          <li><a href="/cgv">CGV</a></li>
+          <li><a href="/confidentialite">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <div>© 2026 Firovia · SIREN 106 429 749 · Logiciel de gestion maintenance sécurité incendie</div>
+      <div>Conçu en France · Données hébergées en France</div>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/origine.js" defer></script>
+<script src="/js/mesure.js" defer></script>
+<script src="/js/aide.js" defer></script>
+</body>
+</html>
