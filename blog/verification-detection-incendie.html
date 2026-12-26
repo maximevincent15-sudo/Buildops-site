@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<title>Vérification de la détection incendie : textes, contrôles et anomalies — Firovia</title>
+<meta name="description" content="Ce que disent les textes sur la détection incendie et le SSI (ERP, lieux de travail, logements), ce que le technicien vérifie à la centrale, sur les détecteurs et les déclencheurs manuels, et les anomalies fréquentes."/>
+<meta name="keywords" content="vérification détection incendie, maintenance SSI, contrôle système de sécurité incendie, détecteur de fumée, déclencheur manuel, MS 73, MS 68, contrat d'entretien SSI, logiciel maintenance incendie"/>
+<meta name="author" content="Firovia"/>
+<link rel="canonical" href="https://firovia.fr/blog/verification-detection-incendie"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Firovia"/>
+<meta property="og:url" content="https://firovia.fr/blog/verification-detection-incendie"/>
+<meta property="og:title" content="Vérification de la détection incendie : ce que disent les textes et ce que contrôle le technicien"/>
+<meta property="og:description" content="Les textes, les essais fonctionnels, les points de contrôle de la centrale aux asservissements et les anomalies à repérer."/>
+<meta property="og:image" content="https://firovia.fr/og-image.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="article:published_time" content="2026-12-26"/>
+<meta property="article:author" content="Firovia"/>
+<meta property="article:section" content="Terrain"/>
+
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Vérification de la détection incendie : ce que disent les textes et ce que contrôle le technicien"/>
+<meta name="twitter:description" content="Les textes, les essais fonctionnels, les points de contrôle de la centrale aux asservissements et les anomalies à repérer."/>
+<meta name="twitter:image" content="https://firovia.fr/og-image.jpg"/>
+
+<!-- Schema.org Article + FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vérification de la détection incendie : ce que disent les textes et ce que contrôle le technicien",
+  "description": "Ce que disent les textes sur la détection incendie et le SSI (ERP, lieux de travail, logements), ce que le technicien vérifie à la centrale, sur les détecteurs et les déclencheurs manuels, et les anomalies fréquentes.",
+  "image": "https://firovia.fr/og-image.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "url": "https://firovia.fr/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Firovia",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://firovia.fr/og-image.png"
+    }
+  },
+  "datePublished": "2026-12-26",
+  "dateModified": "2026-12-26",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://firovia.fr/blog/verification-detection-incendie"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "À quelle fréquence faut-il vérifier une détection incendie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans un ERP, l'article MS 73 demande une vérification au moins une fois par an, avec les essais fonctionnels des détecteurs prévus à l'article MS 56. Les SSI de catégorie A et B sont en plus vérifiés tous les trois ans par une personne ou un organisme agréé. Entre deux visites, l'exploitant s'assure du bon fonctionnement de l'installation au moins une fois par semaine (article MS 69)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Un contrat d'entretien est-il obligatoire ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dans un ERP, l'article MS 58 demande que toute installation de détection fasse l'objet d'un contrat d'entretien avec un installateur qualifié, essais fonctionnels compris. L'article MS 68 impose aussi un contrat d'entretien pour les SSI de catégorie A et B. Le contrat est annexé au registre de sécurité."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle différence entre SSI, SDI et CMSI ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le SSI (système de sécurité incendie) regroupe tout ce qui sert à détecter un incendie et à mettre le bâtiment en sécurité. Le SDI (système de détection incendie) en est la partie qui détecte : détecteurs automatiques, déclencheurs manuels et centrale. Le CMSI (centralisateur de mise en sécurité incendie) commande la mise en sécurité : alarme d'évacuation, fermeture des portes, désenfumage, arrêt de la ventilation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que doit faire l'exploitant entre deux visites ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L'article MS 69 lui demande de s'assurer au moins une fois par semaine du bon fonctionnement de l'installation et de ses alimentations de sécurité, de faire faire les remises en état au plus vite et de garder un stock de petites fournitures, comme les vitres des déclencheurs manuels. Son personnel doit aussi être initié au fonctionnement du système d'alarme."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les détecteurs de fumée des logements sont-ils concernés ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non, ce sont des détecteurs autonomes, sans centrale. Chaque logement doit avoir au moins un détecteur de fumée : le propriétaire l'installe, l'occupant l'entretient et le remplace si besoin (Code de la construction et de l'habitation, articles L142-1 à L142-4 et R142-1 à R142-5). Ils ne remplacent pas le système de détection d'un ERP ou d'un bâtiment d'activité."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- Fonts -->
+<link href="/fonts/fonts.css" rel="stylesheet"/>
+
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#F2F3F5;--bg2:#E6E8EC;--bg3:#D8DCE4;
+  --ink:#1C2130;--ink2:#5A6070;--ink3:#9AA0AE;
+  --acc:#3A5CA8;--acc2:#5578C8;--acc-lt:#E8EEF8;
+  --wht:#F8F9FB;
+  --brd:rgba(28,33,48,.10);--brd2:rgba(28,33,48,.18);
+  --grn:#2E7D5E;--grn-lt:#D4EDE5;
+  --red:#A83A3A;--red-lt:#FDEAEA;
+  --org:#C45A1A;--org-lt:#F5E0D0;
+  --r:10px;--rlg:18px;
+}
+html{scroll-behavior:smooth;}
+html,body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;}
+h1,h2,h3,h4{font-family:'Syne',sans-serif;letter-spacing:-.5px;}
+a{text-decoration:none;color:inherit;cursor:pointer;}
+
+#topnav{position:fixed;top:0;left:0;right:0;z-index:999;display:flex;align-items:center;justify-content:space-between;padding:.85rem 4%;background:rgba(242,243,245,.95);backdrop-filter:blur(14px);border-bottom:.5px solid var(--brd);}
+.logo{display:flex;align-items:center;gap:9px;cursor:pointer;}
+.logo-txt{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:var(--ink);}
+.logo-txt span{color:var(--acc);}
+.nav-links{display:flex;gap:1.8rem;list-style:none;}
+.nav-links a{font-size:.88rem;color:var(--ink2);font-weight:500;}
+.nav-links a:hover{color:var(--ink);}
+.nav-links a.active{color:var(--ink);font-weight:600;}
+.nav-r{display:flex;gap:.6rem;align-items:center;}
+.btn-sm{display:inline-block;padding:.48rem 1.1rem;border-radius:100px;font-size:.85rem;font-weight:500;cursor:pointer;border:1px solid var(--brd2);background:transparent;color:var(--ink);transition:background .15s;}
+.btn-sm:hover{background:var(--bg2);}
+.btn-sm.acc{background:var(--acc);color:white;border-color:var(--acc);}
+.btn-sm.acc:hover{background:var(--acc2);}
+@media(max-width:720px){.nav-links{display:none;}}
+
+main{padding-top:80px;padding-bottom:40px;}
+.container{max-width:760px;margin:0 auto;padding:0 4%;}
+
+.crumb{padding:24px 0 0;font-size:.82rem;color:var(--ink3);}
+.crumb a{color:var(--ink2);}
+.crumb a:hover{color:var(--acc);}
+.crumb span{margin:0 8px;color:var(--ink3);}
+
+.art-head{padding:32px 0 40px;border-bottom:1px solid var(--brd);}
+.art-meta{display:flex;gap:12px;align-items:center;margin-bottom:18px;flex-wrap:wrap;}
+.art-cat{font-size:.72rem;font-weight:700;color:var(--acc);background:var(--acc-lt);padding:4px 10px;border-radius:100px;letter-spacing:.6px;text-transform:uppercase;}
+.art-date,.art-read{font-size:.85rem;color:var(--ink3);}
+.art-read::before{content:"·";margin-right:8px;}
+.art-head h1{font-size:clamp(1.9rem,4.5vw,2.8rem);font-weight:800;line-height:1.15;margin-bottom:18px;}
+.art-lede{font-size:1.12rem;color:var(--ink2);line-height:1.65;}
+
+.toc{background:white;border:1px solid var(--brd);border-radius:var(--rlg);padding:24px 28px;margin:40px 0;}
+.toc-title{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:var(--ink3);letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;}
+.toc ol{list-style:none;counter-reset:toc;padding-left:0;}
+.toc ol li{counter-increment:toc;padding:6px 0;font-size:.92rem;}
+.toc ol li::before{content:counter(toc) ".";color:var(--acc);font-weight:700;margin-right:10px;}
+.toc a{color:var(--ink2);transition:color .15s;}
+.toc a:hover{color:var(--acc);}
+
+.content{padding:24px 0 48px;}
+.content h2{font-size:1.7rem;font-weight:800;line-height:1.2;margin:48px 0 16px;}
+.content h2:first-child{margin-top:24px;}
+.content h3{font-family:'Inter',sans-serif;font-size:1.15rem;font-weight:700;letter-spacing:0;margin:32px 0 12px;color:var(--ink);}
+.content p{color:var(--ink);font-size:1.02rem;line-height:1.75;margin-bottom:18px;}
+.content p strong{font-weight:700;color:var(--ink);}
+.content ul,.content ol{margin:18px 0 24px;padding-left:0;list-style:none;}
+.content ul li{position:relative;padding-left:26px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ul li::before{content:"";position:absolute;left:4px;top:.65rem;width:8px;height:8px;background:var(--acc);border-radius:50%;}
+.content ol{counter-reset:ol;}
+.content ol li{counter-increment:ol;position:relative;padding-left:36px;color:var(--ink);font-size:1.02rem;margin-bottom:10px;line-height:1.7;}
+.content ol li::before{content:counter(ol);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--acc-lt);color:var(--acc);font-weight:700;font-size:.78rem;display:flex;align-items:center;justify-content:center;}
+.content a{color:var(--acc);font-weight:500;text-decoration:underline;text-decoration-color:rgba(58,92,168,.3);text-underline-offset:3px;}
+.content a:hover{text-decoration-color:var(--acc);}
+
+.callout{background:white;border:1px solid var(--brd);border-left:4px solid var(--acc);border-radius:var(--r);padding:18px 22px;margin:24px 0;font-size:.95rem;color:var(--ink2);}
+.callout strong{color:var(--ink);}
+.callout.warn{border-left-color:var(--org);background:var(--org-lt);color:#7a3d12;}
+.callout.warn strong{color:#5a2c0d;}
+.callout.tip{border-left-color:var(--grn);background:var(--grn-lt);color:#1f5a44;}
+.callout.tip strong{color:#143828;}
+
+.cmp-table{width:100%;background:white;border:1px solid var(--brd);border-radius:var(--rlg);overflow:hidden;margin:28px 0;font-size:.92rem;border-collapse:collapse;}
+.cmp-table th,.cmp-table td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--brd);}
+.cmp-table th{background:var(--bg2);font-weight:700;font-size:.82rem;letter-spacing:.4px;color:var(--ink);text-transform:uppercase;}
+.cmp-table td{color:var(--ink2);}
+.cmp-table tr:last-child td{border-bottom:none;}
+.cmp-table td:first-child{font-weight:600;color:var(--ink);}
+
+.faq{padding:32px 0;}
+.faq-item{background:white;border:1px solid var(--brd);border-radius:var(--r);padding:20px 24px;margin-bottom:12px;}
+.faq-item h3{font-family:'Inter',sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin:0 0 8px;color:var(--ink);}
+.faq-item p{color:var(--ink2);font-size:.95rem;line-height:1.65;margin:0;}
+
+.cta-box{background:var(--ink);color:white;border-radius:var(--rlg);padding:40px;margin:48px 0;text-align:center;}
+.cta-box h2{font-size:1.55rem;font-weight:800;margin-bottom:10px;color:white;}
+.cta-box p{color:rgba(255,255,255,.7);font-size:.95rem;margin-bottom:22px;}
+.cta-box .btn-cta{display:inline-block;background:white;color:var(--ink);padding:13px 28px;border-radius:100px;font-weight:600;font-size:.95rem;transition:transform .15s;text-decoration:none;}
+.cta-box .btn-cta:hover{transform:translateY(-1px);}
+
+.back-link{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;color:var(--acc);font-weight:600;margin-top:32px;}
+.back-link::before{content:"←";transition:transform .2s;}
+.back-link:hover::before{transform:translateX(-3px);}
+
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:48px 4% 28px;font-size:.88rem;}
+.footer-inner{max-width:1200px;margin:0 auto;}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1);}
+.footer-logo{font-family:'Syne',sans-serif;font-size:1.3rem;font-weight:800;color:white;margin-bottom:10px;}
+.footer-logo span{color:var(--acc2);}
+.footer-tagline{color:rgba(255,255,255,.55);font-size:.85rem;line-height:1.6;max-width:280px;}
+.footer-col h4{font-family:'Inter',sans-serif;font-size:.78rem;font-weight:700;color:white;margin-bottom:12px;letter-spacing:1px;text-transform:uppercase;}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.footer-col a{color:rgba(255,255,255,.6);transition:color .2s;}
+.footer-col a:hover{color:white;}
+.footer-bot{padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:rgba(255,255,255,.4);font-size:.78rem;}
+@media(max-width:720px){
+  .footer-top{grid-template-columns:1fr 1fr;}
+  .toc{padding:18px 20px;}
+  .cmp-table{font-size:.82rem;}
+  .cmp-table th,.cmp-table td{padding:10px 12px;}
+}
+</style>
+</head>
+<!-- NAV -->
+<header id="topnav">
+  <a href="/" class="logo"><span class="logo-txt"><span>Fir</span>ovia</span></a>
+  <nav class="nav-links">
+    <a href="/#features">Fonctionnalités</a>
+    <a href="/#pour-qui">Pour qui</a>
+    <a href="/#tarifs">Tarifs</a>
+    <a href="/blog" class="active">Blog</a>
+    <a href="/#faq">FAQ</a>
+  </nav>
+  <div class="nav-r">
+    <a href="https://app.firovia.fr/auth" class="btn-sm">Connexion</a>
+    <a href="/essai-gratuit" class="btn-sm acc">Essai gratuit</a>
+  </div>
+</header>
+
+
+<main>
+  <div class="container">
+
+    <nav class="crumb">
+      <a href="/">Accueil</a><span>›</span><a href="/blog">Blog</a><span>›</span>Vérification de la détection incendie
+    </nav>
+
+    <header class="art-head">
+      <div class="art-meta">
+        <span class="art-cat">Terrain</span>
+        <span class="art-date">Publié le 26 décembre 2026</span>
+        <span class="art-read">8 min de lecture</span>
+      </div>
+      <h1>Vérification de la détection incendie : ce que disent les textes et ce que contrôle le technicien</h1>
+      <p class="art-lede">
+        Une détection incendie qui marche, c'est une alarme donnée dans les premières minutes, les portes qui se ferment et le désenfumage qui s'ouvre tout seul. Une détection mal entretenue, c'est l'inverse : des détecteurs encrassés qui déclenchent pour rien, une zone mise hors service et oubliée, une batterie à plat. Voici ce que disent les textes, ce que le technicien vérifie et les anomalies qu'il trouve le plus souvent.
+      </p>
+    </header>
+
+    <nav class="toc">
+      <div class="toc-title">Sommaire</div>
+      <ol>
+        <li><a href="#principe">SSI, SDI, CMSI : de quoi parle-t-on ?</a></li>
+        <li><a href="#reglementation">Ce que disent les textes</a></li>
+        <li><a href="#controles">Ce que le technicien vérifie</a></li>
+        <li><a href="#anomalies">Les anomalies les plus fréquentes</a></li>
+        <li><a href="#rapport">Le rapport et le registre</a></li>
+        <li><a href="#terrain">Sur le terrain : nos conseils</a></li>
+        <li><a href="#faq-section">Questions fréquentes</a></li>
+      </ol>
+    </nav>
+
+    <article class="content">
+
+      <h2 id="principe">SSI, SDI, CMSI : de quoi parle-t-on ?</h2>
+
+      <p>
+        Le <strong>système de sécurité incendie (SSI)</strong> regroupe, selon l'article MS 53 du règlement de sécurité, l'ensemble des matériels qui collectent les informations liées à l'incendie, les traitent et mettent l'établissement en sécurité : compartimentage, évacuation, désenfumage, extinction automatique, arrêt de certaines installations techniques.
+      </p>
+
+      <p>
+        On y distingue deux parties :
+      </p>
+
+      <ul>
+        <li><strong>Le système de détection incendie (SDI)</strong> : les détecteurs automatiques (fumée, chaleur, flamme), les déclencheurs manuels et l'équipement de contrôle et de signalisation, la centrale qui reçoit les informations et affiche les alarmes et les défauts.</li>
+        <li><strong>Le système de mise en sécurité incendie (SMSI)</strong>, piloté par le <strong>CMSI</strong> : la diffusion de l'alarme d'évacuation (sirènes, flashs) et les asservissements, comme la fermeture des portes coupe-feu à ventouse, l'ouverture du désenfumage, la fermeture des clapets ou l'arrêt de la ventilation.</li>
+      </ul>
+
+      <p>
+        Les SSI sont classés en <strong>cinq catégories, de A à E</strong>, par ordre de sévérité décroissante (MS 53). La catégorie A est la plus complète : c'est elle qui associe une détection automatique à la mise en sécurité. La catégorie exigée dépend du type d'établissement.
+      </p>
+
+      <h2 id="reglementation">Ce que disent les textes</h2>
+
+      <h3>Établissements recevant du public</h3>
+
+      <ul>
+        <li><strong>Article MS 56</strong> du règlement de sécurité (arrêté du 25 juin 1980) : la détection automatique doit <strong>déceler et signaler tout début d'incendie dans les meilleurs délais</strong> et mettre en œuvre les équipements qui lui sont asservis. En dehors de la première vérification, on le contrôle par des <strong>essais fonctionnels</strong>, avec des appareils de vérification adaptés au type de détecteur.</li>
+        <li><strong>Article MS 57</strong> : une détection suppose, pendant la présence du public, un <strong>personnel permanent et qualifié</strong> capable d'alerter les sapeurs-pompiers. Toutes les dispositions doivent être prises pour <strong>éliminer les fausses alarmes</strong>.</li>
+        <li><strong>Article MS 58</strong> : les matériels sont admis à la marque NF (ou à une certification européenne équivalente), l'installation est faite par des entreprises spécialisées, et toute installation de détection fait l'objet d'un <strong>contrat d'entretien avec un installateur qualifié</strong>, essais fonctionnels compris. Le contrat et la notice d'entretien sont <strong>annexés au registre de sécurité</strong>.</li>
+        <li><strong>Article MS 68</strong> : le SSI est maintenu en bon état de fonctionnement. Pour les <strong>catégories A et B</strong>, un contrat d'entretien est toujours obligatoire. Le contrat, ou les consignes du technicien de l'établissement, précisent la périodicité des interventions et prévoient la réparation rapide des éléments défaillants.</li>
+        <li><strong>Article MS 69</strong> : l'exploitant s'assure <strong>au moins une fois par semaine</strong> du bon fonctionnement de l'installation et de ses alimentations de sécurité. Il garde un stock de petites fournitures, comme les vitres des déclencheurs manuels.</li>
+        <li><strong>Article MS 73</strong> : les installations sont vérifiées <strong>au moins une fois par an</strong>. Les SSI de catégorie A et B sont en plus vérifiés <strong>tous les trois ans par une personne ou un organisme agréé</strong>. Pour la détection, les vérifications comportent les essais fonctionnels de l'article MS 56.</li>
+      </ul>
+
+      <h3>Lieux de travail</h3>
+
+      <p>
+        Le Code du travail parle d'<strong>alarme sonore</strong>. L'article <strong>R4227-34</strong> l'impose dans les établissements où peuvent se trouver plus de cinquante personnes, et partout où l'on manipule des matières inflammables. L'article <strong>R4227-39</strong> demande que la consigne de sécurité incendie prévoie des <strong>essais et visites périodiques du matériel</strong> et des exercices, <strong>au moins tous les six mois</strong>, consignés sur un registre tenu à la disposition de l'inspection du travail. Quand le bâtiment a une détection automatique, souvent à la demande de l'assureur, elle s'entretient avec le reste.
+      </p>
+
+      <h3>Logements</h3>
+
+      <p>
+        Chaque logement doit avoir <strong>au moins un détecteur de fumée</strong> : le propriétaire l'installe, l'occupant l'entretient et le remplace si besoin (Code de la construction et de l'habitation, articles L142-1 à L142-4 et R142-1 à R142-5). Ce sont des appareils autonomes, sans centrale ni contrat : ils ne relèvent pas de la maintenance d'un SSI.
+      </p>
+
+      <h3>Et les normes ?</h3>
+
+      <p>
+        Le règlement renvoie aux normes en vigueur. Les plus citées sont la <strong>NF S 61-970</strong> pour l'installation de la détection, la <strong>NF S 61-933</strong> pour l'exploitation et la maintenance des SSI (édition 2022, complétée par plusieurs amendements) et la série <strong>NF EN 54</strong> pour les matériels. Sur certains sites, l'assureur demande aussi une installation selon la règle APSAD R7, avec ses propres vérifications.
+      </p>
+
+      <div class="callout warn">
+        <strong>À vérifier pour chaque site :</strong> les obligations exactes dépendent du type et de la catégorie de l'établissement, de la catégorie du SSI, du contrat d'entretien et parfois des exigences de l'assureur. En cas de doute, reportez-vous aux textes applicables, à la norme en vigueur et au cahier des charges de votre client.
+      </div>
+
+      <h2 id="controles">Ce que le technicien vérifie</h2>
+
+      <h3>Avant de commencer</h3>
+
+      <ul>
+        <li><strong>Prévenir</strong> l'exploitant, le service de sécurité et, s'il y en a une, la société de télésurveillance : un essai d'alarme non annoncé finit vite en appel aux pompiers.</li>
+        <li><strong>Lire le journal</strong> de la centrale avant de toucher à quoi que ce soit : alarmes, dérangements et zones mises hors service depuis la dernière visite.</li>
+      </ul>
+
+      <h3>À la centrale</h3>
+
+      <ul>
+        <li>L'<strong>alimentation secteur</strong> et la <strong>batterie de secours</strong> : présence, état, date de remplacement, essai sur batterie.</li>
+        <li><strong>Aucun défaut ni dérangement actif</strong>, aucune zone ou aucun détecteur laissé hors service.</li>
+        <li>Le <strong>plan des zones</strong> ou la liste des points, à jour et affiché près de la centrale, pour que les secours sachent où aller.</li>
+      </ul>
+
+      <h3>Les détecteurs</h3>
+
+      <ul>
+        <li>L'<strong>implantation</strong> correspond au plan : aucun détecteur manquant, déplacé, peint, masqué par un faux plafond ou encore sous son capot de chantier.</li>
+        <li>L'<strong>essai fonctionnel</strong> avec l'appareil adapté au type de détecteur, comme un aérosol d'essai sur perche pour la fumée ou une source de chaleur pour un détecteur thermique.</li>
+        <li>Le <strong>report à la centrale</strong> : l'alarme s'affiche sur la bonne zone, ou sur la bonne adresse pour un système adressable.</li>
+        <li>L'<strong>adéquation au local</strong> : un local qui a changé d'usage (atelier, cuisine, stockage) peut demander un autre type de détecteur.</li>
+      </ul>
+
+      <h3>Les déclencheurs manuels</h3>
+
+      <ul>
+        <li>Accessibles, signalés, avec leur vitre ou leur membrane en place.</li>
+        <li>Essai avec la clé de réarmement et report sur la bonne zone.</li>
+      </ul>
+
+      <h3>L'alarme et les asservissements</h3>
+
+      <ul>
+        <li>Les <strong>sirènes et flashs</strong> fonctionnent et le signal d'évacuation s'entend dans tout le bâtiment, y compris dans les locaux ajoutés ou cloisonnés depuis la dernière visite.</li>
+        <li>Les <strong>asservissements</strong> prévus se déclenchent : portes coupe-feu à ventouse qui se ferment, désenfumage, clapets, arrêt de la ventilation, déverrouillage des issues.</li>
+        <li>À la fin, tout est <strong>réarmé et remis en service</strong> : aucune porte, aucun clapet ni aucune zone ne reste en position de sécurité ou hors service, et la télésurveillance est prévenue de la fin des essais.</li>
+      </ul>
+
+      <h2 id="anomalies">Les anomalies les plus fréquentes</h2>
+
+      <ul>
+        <li><strong>Un détecteur masqué ou retiré</strong> : faux plafond refait, peinture, capot de chantier jamais enlevé.</li>
+        <li><strong>Un local transformé</strong> (cloison ajoutée, nouvelle activité) sans que la détection ait suivi.</li>
+        <li><strong>Des détecteurs encrassés</strong> qui provoquent des alarmes intempestives, jusqu'à ce que quelqu'un mette la zone hors service.</li>
+        <li><strong>Une zone hors service oubliée</strong> après un incident ou des travaux.</li>
+        <li><strong>Une batterie de secours en fin de vie.</strong></li>
+        <li><strong>Un déclencheur manuel caché</strong> par du mobilier, ou une vitre cassée sans pièce de rechange.</li>
+        <li><strong>Un asservissement qui ne répond plus</strong> : ventouse, clapet ou volet de désenfumage.</li>
+        <li><strong>Une alarme inaudible</strong> dans une partie du bâtiment.</li>
+        <li><strong>Un registre vide</strong> : aucune trace des vérifications hebdomadaires de l'exploitant ni du contrat d'entretien.</li>
+      </ul>
+
+      <p>
+        Chaque anomalie mérite une photo, l'action recommandée et une priorité : c'est ce qui permet au client de comprendre l'urgence, et à vous de préparer le devis.
+      </p>
+
+      <h2 id="rapport">Le rapport et le registre</h2>
+
+      <p>
+        Un bon rapport de vérification de détection donne, <strong>élément par élément</strong> : le repère (DET-01, DET-02…), le type (détecteur de fumée, de chaleur, déclencheur manuel, sirène, flash, centrale), la zone, le résultat de l'essai et les anomalies avec photo. En tête, une synthèse : combien d'éléments essayés, combien en état, combien à traiter, et l'état de la centrale et de la batterie.
+      </p>
+
+      <p>
+        Le client le signe et en garde une copie, et la vérification est reportée dans son registre de sécurité, auquel sont annexés le contrat d'entretien et la notice de l'installation. Pour voir à quoi ressemble un rapport complet, <a href="/exemple-rapport-verification-incendie">consultez notre exemple de rapport de vérification incendie</a>.
+      </p>
+
+      <h2 id="terrain">Sur le terrain : nos conseils</h2>
+
+      <ul>
+        <li><strong>Faites l'inventaire à la première visite</strong> : le plan des zones, la liste des détecteurs et des déclencheurs, le modèle de la centrale, la date de la batterie.</li>
+        <li><strong>Notez quels éléments ont été essayés</strong> à chaque passage : vous savez où vous en êtes sur l'ensemble du parc, et le client aussi.</li>
+        <li><strong>Gardez le journal de la centrale en photo</strong> : les défauts qui reviennent disent souvent plus que l'essai du jour.</li>
+        <li><strong>Laissez l'exploitant avec ses consignes</strong> : sa vérification hebdomadaire, le stock de vitres de déclencheurs, et qui appeler en cas de dérangement.</li>
+        <li><strong>Signalez les transformations</strong> du bâtiment : une cloison ou un changement d'usage peuvent rendre la détection insuffisante, et c'est au client de faire adapter l'installation.</li>
+      </ul>
+
+      <div class="callout tip">
+        <strong>💡 Le cas Firovia :</strong> dans Firovia, chaque élément de la détection a sa fiche : détecteur de fumée ou de chaleur, déclencheur manuel, sirène, flash ou centrale, adressable ou non, avec son repère et sa zone. Le technicien coche sur son téléphone, même sans réseau, une liste de contrôle en 15 points, de la centrale aux asservissements, note les anomalies avec photo, et le rapport part signé à la fin de la visite. <a href="/fonctionnalites">Voir toutes les fonctionnalités</a>.
+      </div>
+
+      <!-- CTA -->
+      <div class="cta-box">
+        <h2>Vos vérifications de détection incendie, notées sur place</h2>
+        <p>Liste de contrôle sur le téléphone, photos, rapport et registre envoyés au client à la fin de la visite. 49 € HT par technicien et par mois, 14 jours d'essai gratuit.</p>
+        <a href="/essai-gratuit" class="btn-cta">Démarrer l'essai gratuit →</a>
+      </div>
+
+      <h2 id="faq-section">Questions fréquentes</h2>
+
+      <div class="faq">
+        <div class="faq-item">
+          <h3>À quelle fréquence faut-il vérifier une détection incendie&nbsp;?</h3>
+          <p>Dans un ERP, l'article MS 73 demande une vérification au moins une fois par an, avec les essais fonctionnels des détecteurs prévus à l'article MS 56. Les SSI de catégorie A et B sont en plus vérifiés tous les trois ans par une personne ou un organisme agréé. Entre deux visites, l'exploitant s'assure du bon fonctionnement de l'installation au moins une fois par semaine (article MS 69).</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Un contrat d'entretien est-il obligatoire&nbsp;?</h3>
+          <p>Dans un ERP, l'article MS 58 demande que toute installation de détection fasse l'objet d'un contrat d'entretien avec un installateur qualifié, essais fonctionnels compris. L'article MS 68 impose aussi un contrat d'entretien pour les SSI de catégorie A et B. Le contrat est annexé au registre de sécurité.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Quelle différence entre SSI, SDI et CMSI&nbsp;?</h3>
+          <p>Le SSI (système de sécurité incendie) regroupe tout ce qui sert à détecter un incendie et à mettre le bâtiment en sécurité. Le SDI (système de détection incendie) en est la partie qui détecte : détecteurs automatiques, déclencheurs manuels et centrale. Le CMSI (centralisateur de mise en sécurité incendie) commande la mise en sécurité : alarme d'évacuation, fermeture des portes, désenfumage, arrêt de la ventilation.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Que doit faire l'exploitant entre deux visites&nbsp;?</h3>
+          <p>L'article MS 69 lui demande de s'assurer au moins une fois par semaine du bon fonctionnement de l'installation et de ses alimentations de sécurité, de faire faire les remises en état au plus vite et de garder un stock de petites fournitures, comme les vitres des déclencheurs manuels. Son personnel doit aussi être initié au fonctionnement du système d'alarme.</p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Les détecteurs de fumée des logements sont-ils concernés&nbsp;?</h3>
+          <p>Non, ce sont des détecteurs autonomes, sans centrale. Chaque logement doit avoir au moins un détecteur de fumée : le propriétaire l'installe, l'occupant l'entretient et le remplace si besoin (Code de la construction et de l'habitation, articles L142-1 à L142-4 et R142-1 à R142-5). Ils ne remplacent pas le système de détection d'un ERP ou d'un bâtiment d'activité.</p>
+        </div>
+
+      </div>
+
+      <a href="/blog" class="back-link">Retour au blog</a>
+
+    </article>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-logo"><span>Fir</span>ovia</div>
+        <p class="footer-tagline">Le logiciel de gestion pour les PME de maintenance en sécurité incendie. Conçu en France, données hébergées en France.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="/#features">Fonctionnalités</a></li>
+          <li><a href="/#tarifs">Tarifs</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a href="/essai-gratuit">Essai gratuit</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/securite">Sécurité &amp; RGPD</a></li>
+          <li><a href="mailto:contact@firovia.fr">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="/mentions-legales">Mentions légales</a></li>
+          <li><a href="/cgu">CGU</a></li>
+          <li><a href="/cgv">CGV</a></li>
+          <li><a href="/confidentialite">Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bot">
+      <div>© 2026 Firovia · SIREN 106 429 749 · Logiciel de gestion maintenance sécurité incendie</div>
+      <div>Conçu en France · Données hébergées en France</div>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/origine.js" defer></script>
+<script src="/js/mesure.js" defer></script>
+<script src="/js/aide.js" defer></script>
+</body>
+</html>
